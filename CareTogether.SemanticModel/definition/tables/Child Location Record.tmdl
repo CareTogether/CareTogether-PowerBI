@@ -673,7 +673,8 @@ table 'Child Location Record'
 		annotation SummarizationSetBy = Automatic
 
 	column started_at_utc
-		dataType: string
+		dataType: dateTime
+		formatString: General Date
 		displayFolder: _columns
 		lineageTag: 791ce6a0-2ee4-4081-b343-b8fdbca0591e
 		summarizeBy: none
@@ -684,7 +685,8 @@ table 'Child Location Record'
 		annotation SummarizationSetBy = Automatic
 
 	column ended_at_utc
-		dataType: string
+		dataType: dateTime
+		formatString: General Date
 		displayFolder: _columns
 		lineageTag: 7aef9a5a-f9fa-4e69-b055-2ba9a574521a
 		summarizeBy: none
@@ -706,15 +708,17 @@ table 'Child Location Record'
 		annotation SummarizationSetBy = Automatic
 
 	column duration
-		dataType: string
+		dataType: double
 		displayFolder: _columns
 		lineageTag: 8e66829d-3f54-4537-a59c-ab1f366f23ac
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: duration
 
 		changedProperty = IsHidden
 
 		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	column rls_key
 		dataType: string
@@ -761,7 +765,7 @@ table 'Child Location Record'
 		annotation SummarizationSetBy = Automatic
 
 	column index
-		dataType: string
+		dataType: double
 		displayFolder: _columns
 		lineageTag: 9c14381c-e8db-48c7-8acd-615154692dfd
 		summarizeBy: none
@@ -771,8 +775,11 @@ table 'Child Location Record'
 
 		annotation SummarizationSetBy = Automatic
 
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
 	column first_care_date
-		dataType: string
+		dataType: dateTime
+		formatString: General Date
 		displayFolder: _columns
 		lineageTag: 94556ba6-cf54-4833-a6fa-76a3f7252742
 		summarizeBy: none
@@ -783,7 +790,8 @@ table 'Child Location Record'
 		annotation SummarizationSetBy = Automatic
 
 	column is_first_care
-		dataType: string
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
 		displayFolder: _columns
 		lineageTag: 27b61143-3679-4558-b580-fa047126dd85
 		summarizeBy: none
@@ -795,7 +803,7 @@ table 'Child Location Record'
 
 	column arrangement_type
 		dataType: string
-		lineageTag: 5604a1a7-43a8-4b13-a8f6-da8dc1d46ccf
+		lineageTag: 579e96c3-6e6e-4fb8-a591-fb0f3b679794
 		summarizeBy: none
 		sourceColumn: arrangement_type
 
@@ -803,7 +811,7 @@ table 'Child Location Record'
 
 	column child_person_name
 		dataType: string
-		lineageTag: fd895ec2-e0b1-4f0f-b309-05e47d6dc8db
+		lineageTag: 9a080a5d-baf5-4906-8777-7368b8f84cbe
 		summarizeBy: none
 		sourceColumn: child_person_name
 
@@ -811,7 +819,7 @@ table 'Child Location Record'
 
 	column child_family_name
 		dataType: string
-		lineageTag: 150f9a63-8840-4f46-b624-b717c2a67106
+		lineageTag: d7123a68-070e-4960-a715-b8da395b7d8a
 		summarizeBy: none
 		sourceColumn: child_family_name
 
@@ -819,7 +827,7 @@ table 'Child Location Record'
 
 	column family_name
 		dataType: string
-		lineageTag: 4cf00c61-1862-472f-9e3e-857a5008542b
+		lineageTag: 761ded1f-d525-4c23-8909-348be0c731f1
 		summarizeBy: none
 		sourceColumn: family_name
 
@@ -864,46 +872,60 @@ table 'Child Location Record'
 				    expandClientChild,
 				    "Child.Family",
 				    {"Name"},
-				    {"child_family_name"}
+				    {"Child.Family.Name"}
 				  ),
 				
 				  expandVolunteerFamily = Table.ExpandRecordColumn(
 				    expandClientFamily,
 				    "Family",
 				    {"Name"},
-				    {"family_name"}
+				    {"Family.Name"}
 				  ),
 				
 				  expandArrangementType = Table.ExpandRecordColumn(
 				    expandVolunteerFamily,
 				    "Arrangement",
 				    {"TypeName"},
-				    {"arrangement_type"}
+				    {"Arrangement.TypeName"}
 				  ),
 				
 				  addChildFullName = Table.AddColumn(
 				    expandArrangementType,
-				    "child_person_name",
-				    each Text.Combine({[Child.FirstName], " ", [Child.LastName]}),
-				    type text
+				    "ChildPersonName",
+				    each Text.Combine({[Child.FirstName], " ", [Child.LastName]})
 				  ),
 				
-				  removeColumns = Table.RemoveColumns(
+				  selectColumns = Table.SelectColumns(
 				    addChildFullName,
 				    {
-				      "Child.FirstName",
-				      "Child.LastName"
+				      "OrganizationId",
+				      "LocationId",
+				      "ArrangementId",
+				      "Arrangement.TypeName",
+				      "ChildPersonId",
+				      "ChildPersonName",
+				      "Child.Family.Name",
+				      "FamilyId",
+				      "Family.Name",
+				      "StartedAtUtc",
+				      "EndedAtUtc",
+				      "ChildcarePlan",
+				      "Duration"
 				    }
 				  ),
 				
 				  renameColumns = Table.RenameColumns(
-				    removeColumns,
+				    selectColumns,
 				    {
 				      {"OrganizationId", "organization_id"},
 				      {"LocationId", "location_id"},
 				      {"ArrangementId", "arrangement_id"},
+				      {"Arrangement.TypeName", "arrangement_type"},
 				      {"ChildPersonId", "child_person_id"},
+				      {"ChildPersonName", "child_person_name"},
+				      {"Child.Family.Name", "child_family_name"},
 				      {"FamilyId", "family_id"},
+				      {"Family.Name", "family_name"},
 				      {"StartedAtUtc", "started_at_utc"},
 				      {"EndedAtUtc", "ended_at_utc"},
 				      {"ChildcarePlan", "childcare_plan"},
@@ -911,45 +933,40 @@ table 'Child Location Record'
 				    }
 				  ),
 				
-				  // Create the RLS key.
 				  addRLSKey = Table.AddColumn(
 				    renameColumns,
 				    "rls_key",
-				    each Text.Combine({[organization_id], "-", [location_id]}),
-				    type text
+				    each Text.Combine({[organization_id], "-", [location_id]})
 				  ),
 				
-				  // Create the arrangement unique key.
 				  addArrangementUniqueKey = Table.AddColumn(
 				    addRLSKey,
 				    "arrangement_uid",
 				    each
 				      if [arrangement_id] <> null then
-				        [rls_key] & "-" & [arrangement_id]
+				        Text.Combine({[rls_key], "-", [arrangement_id]})
 				      else
 				        null,
 				    type text
 				  ),
 				
-				  // Create the child person unique key.
 				  addChildPersonUniqueKey = Table.AddColumn(
 				    addArrangementUniqueKey,
 				    "child_person_uid",
 				    each
 				      if [child_person_id] <> null then
-				        [rls_key] & "-" & [child_person_id]
+				        Text.Combine({[rls_key], "-", [child_person_id]})
 				      else
 				        null,
 				    type text
 				  ),
 				
-				  // Create the volunteer family unique key.
 				  addVolunteerFamilyUniqueKey = Table.AddColumn(
 				    addChildPersonUniqueKey,
 				    "family_uid",
 				    each
 				      if [family_id] <> null then
-				        [rls_key] & "-" & [family_id]
+				        Text.Combine({[rls_key], "-", [family_id]})
 				      else
 				        null,
 				    type text
@@ -959,11 +976,32 @@ table 'Child Location Record'
 				    addVolunteerFamilyUniqueKey,
 				    "index",
 				    1,
-				    1,
-				    Int64.Type
+				    1
 				  ),
 				
-				  // Calculate the first care date within each child group.
+				  // Build the output schema from the original table type.
+				  emptyTable = #table(
+				    Value.Type(addTableIndex),
+				    {}
+				  ),
+				
+				  schemaFirstCareDate = Table.AddColumn(
+				    emptyTable,
+				    "first_care_date",
+				    each null,
+				    type nullable datetimezone
+				  ),
+				
+				  schemaIsFirstCare = Table.AddColumn(
+				    schemaFirstCareDate,
+				    "is_first_care",
+				    each false,
+				    type logical
+				  ),
+				
+				  outputSchema = Value.Type(schemaIsFirstCare),
+				
+				  // Calculate First Care without branching or self-joining.
 				  groupChildRecords = Table.Group(
 				    addTableIndex,
 				    {"child_person_uid"},
@@ -974,14 +1012,17 @@ table 'Child Location Record'
 				
 				          let
 				
+				            // Identify valid childcare records.
 				            validCareRecords = Table.SelectRows(
 				              childRecords,
 				              each
+				                [child_person_uid] <> null and
 				                [started_at_utc] <> null and
 				                [childcare_plan] <> null and
 				                [childcare_plan] <> "WithParent"
 				            ),
 				
+				            // Find the earliest valid childcare date.
 				            firstCareDate = List.Min(
 				              validCareRecords[started_at_utc],
 				              null
@@ -994,10 +1035,17 @@ table 'Child Location Record'
 				              type nullable datetimezone
 				            ),
 				
+				            // Flag only valid first childcare records.
 				            addIsFirstCareFlag = Table.AddColumn(
 				              addFirstCareDate,
 				              "is_first_care",
-				              each [started_at_utc] = firstCareDate,
+				              each
+				                [child_person_uid] <> null and
+				                [first_care_date] <> null and
+				                [started_at_utc] <> null and
+				                [childcare_plan] <> null and
+				                [childcare_plan] <> "WithParent" and
+				                [started_at_utc] = [first_care_date],
 				              type logical
 				            )
 				
@@ -1005,68 +1053,20 @@ table 'Child Location Record'
 				
 				            addIsFirstCareFlag,
 				
-				        type table
+				        outputSchema
 				      }
 				    }
 				  ),
 				
-				  // Expand the enriched child records.
-				  expandChildRecords = Table.ExpandTableColumn(
-				    groupChildRecords,
-				    "records",
-				    {
-				      "organization_id",
-				      "location_id",
-				      "arrangement_id",
-				      "arrangement_type",
-				      "child_person_id",
-				      "child_person_name",
-				      "child_family_name",
-				      "family_id",
-				      "family_name",
-				      "started_at_utc",
-				      "ended_at_utc",
-				      "childcare_plan",
-				      "duration",
-				      "rls_key",
-				      "arrangement_uid",
-				      "family_uid",
-				      "index",
-				      "first_care_date",
-				      "is_first_care"
-				    }
-				  ),
-				
-				  // Preserve the original output column order.
-				  reorderColumns = Table.ReorderColumns(
-				    expandChildRecords,
-				    {
-				      "organization_id",
-				      "location_id",
-				      "arrangement_id",
-				      "arrangement_type",
-				      "child_person_id",
-				      "child_person_name",
-				      "child_family_name",
-				      "family_id",
-				      "family_name",
-				      "started_at_utc",
-				      "ended_at_utc",
-				      "childcare_plan",
-				      "duration",
-				      "rls_key",
-				      "arrangement_uid",
-				      "child_person_uid",
-				      "family_uid",
-				      "index",
-				      "first_care_date",
-				      "is_first_care"
-				    }
+				  // Combine the records while preserving the original column schema.
+				  combineChildRecords = Table.Combine(
+				    groupChildRecords[records],
+				    outputSchema
 				  )
 				
 				in
 				
-				  reorderColumns
+				  combineChildRecords
 
 	changedProperty = IsHidden
 

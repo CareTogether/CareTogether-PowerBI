@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "f3feacfb51a76f9c582e",
   "position": {
     "x": 11.166277153719399,
@@ -845,6 +845,34 @@
           }
         },
         "type": "Categorical"
+      },
+      {
+        "name": "360bb5be034e9ca2126e",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Child Location Record Expanded"
+              }
+            },
+            "Property": "# of Days of Care CP"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "91dcf320c38599c2a544",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Child Location Record Expanded"
+              }
+            },
+            "Property": "# of Nights of Care CP"
+          }
+        },
+        "type": "Advanced"
       }
     ],
     "filterSortOrder": "Custom"
