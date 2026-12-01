@@ -280,15 +280,13 @@ table 'Child Location Record Expanded'
 		annotation UnderlyingDateTimeDataType = Date
 
 	column index
-		dataType: double
+		dataType: string
 		displayFolder: _columns
 		lineageTag: 7aaa0f05-c6ae-4512-aa12-efaacddbed11
 		summarizeBy: none
 		sourceColumn: index
 
 		annotation SummarizationSetBy = Automatic
-
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	column childcare_plan
 		dataType: string
