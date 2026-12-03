@@ -1,9 +1,9 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "0b5fb990eb8ff8b9792a",
   "position": {
-    "x": 1307.5,
-    "y": 61.666666666666671,
+    "x": 660,
+    "y": 62.307692307692307,
     "z": 26000,
     "height": 35,
     "width": 55.831385768596995,
@@ -222,6 +222,20 @@
           ]
         },
         "howCreated": "User"
+      },
+      {
+        "name": "875e7817ef0833a34aa4",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "(HELP) Cases & Referrals"
+              }
+            },
+            "Property": "Info Button"
+          }
+        },
+        "type": "Advanced"
       }
     ]
   }

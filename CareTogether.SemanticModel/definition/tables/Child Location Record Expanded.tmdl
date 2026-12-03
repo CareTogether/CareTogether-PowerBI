@@ -267,6 +267,14 @@ table 'Child Location Record Expanded'
 			)
 		lineageTag: cbc6e22b-bcc2-4694-8086-7d401dbfb4ef
 
+	measure '# Days/Nights of Care' =
+			IF(
+			    NOT ISBLANK([# of Days of Care CP]) && NOT ISBLANK( [# of Nights of Care CP]),
+			    [# of Days of Care CP] & " / " & [# of Nights of Care CP],
+			    BLANK()
+			)
+		lineageTag: 9ad19e6b-6166-434f-84d2-4b4ce295cdd2
+
 	column date
 		dataType: dateTime
 		formatString: Short Date

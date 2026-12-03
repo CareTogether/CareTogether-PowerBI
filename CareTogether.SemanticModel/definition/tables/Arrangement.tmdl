@@ -913,6 +913,489 @@ table Arrangement
 		formatString: 0
 		lineageTag: d3a67f8c-4134-4489-a5eb-43a4c013704b
 
+	measure '# of Families Supported CP' = [# of Families Served CP]
+		formatString: 0
+		lineageTag: 22ee4169-1df2-4a8a-906b-475d03ca80c0
+
+	measure '# of Families Supported PP' = [# of Families Served PP]
+		formatString: 0
+		lineageTag: 823b2b17-ac14-4439-9472-71e68f8e898d
+
+	measure '# of Families Supported PoP' = [# of Families Served PoP]
+		lineageTag: 4d3f588c-1dbc-4744-a674-62a1d6e67b16
+
+	measure '# of People Supported CP' =
+			
+			
+			/*
+			CP = Current Period
+			
+			Counts the number of unique people in client families
+			with at least one Arrangement that started during the
+			selected timeframe.
+			
+			The count includes direct clients and other members
+			of their families. Each person is counted once, even
+			if the family had multiple qualifying Arrangements.
+			
+			An Arrangement qualifies when it has a start date
+			within the selected timeframe, starts on or before
+			today, and is not Cancelled.
+			
+			The Client Type filter applies when identifying
+			qualifying Arrangements. All members of the resulting
+			families are included in the supported count.
+			*/
+			
+			VAR startDate = [Selected Timeframe Start]
+			VAR endDate = [Selected Timeframe End]
+			VAR todayDate = TODAY ()
+			
+			VAR servedFamilies =
+			    CALCULATETABLE (
+			        SUMMARIZE (
+			            Arrangement,
+			            Arrangement[organization_id],
+			            Arrangement[family_id]
+			        ),
+			        Arrangement[started_utc] >= startDate,
+			        Arrangement[started_utc] < endDate + 1,
+			        Arrangement[started_utc] < todayDate + 1,
+			        NOT ISBLANK ( Arrangement[started_utc] ),
+			        Arrangement[phase] <> "Cancelled",
+			        NOT ISBLANK ( Arrangement[family_id] ),
+			        USERELATIONSHIP ( Arrangement[location_id], Location[location_id] )
+			    )
+			
+			RETURN
+			    CALCULATE (
+			        COUNTROWS (
+			            SUMMARIZE (
+			                'Client Person',
+			                'Client Person'[organization_id],
+			                'Client Person'[person_id]
+			            )
+			        ),
+			        REMOVEFILTERS ( 'Client Person' ),
+			        TREATAS (
+			            servedFamilies,
+			            'Client Person'[organization_id],
+			            'Client Person'[family_id]
+			        ),
+			        NOT ISBLANK ( 'Client Person'[person_id] )
+			    )
+		formatString: 0
+		lineageTag: 7d6e55e4-024f-4d33-bb04-a81e5ea1eb2d
+
+	measure '# of People Supported PP' =
+			
+			
+			/*
+			PP = Previous Period
+			
+			Counts the number of unique people in client families
+			with at least one Arrangement that started during the
+			previous period. The count includes direct clients
+			and other members of their families.
+			
+			The previous period immediately precedes the selected
+			timeframe and has the same number of days.
+			
+			The same Arrangement eligibility, Client Type filter,
+			and person deduplication rules as Current Period apply.
+			The qualifying families are determined using Arrangement
+			start dates in the previous period.
+			*/
+			
+			VAR currentStartDate = [Selected Timeframe Start]
+			VAR currentEndDate = [Selected Timeframe End]
+			VAR todayDate = TODAY ()
+			VAR periodDays = DATEDIFF ( currentStartDate, currentEndDate, DAY ) + 1
+			VAR previousStartDate = currentStartDate - periodDays
+			VAR previousEndDate = currentStartDate - 1
+			
+			VAR servedFamilies =
+			    CALCULATETABLE (
+			        SUMMARIZE (
+			            Arrangement,
+			            Arrangement[organization_id],
+			            Arrangement[family_id]
+			        ),
+			        Arrangement[started_utc] >= previousStartDate,
+			        Arrangement[started_utc] < previousEndDate + 1,
+			        Arrangement[started_utc] < todayDate + 1,
+			        NOT ISBLANK ( Arrangement[started_utc] ),
+			        Arrangement[phase] <> "Cancelled",
+			        NOT ISBLANK ( Arrangement[family_id] ),
+			        USERELATIONSHIP ( Arrangement[location_id], Location[location_id] )
+			    )
+			
+			RETURN
+			    CALCULATE (
+			        COUNTROWS (
+			            SUMMARIZE (
+			                'Client Person',
+			                'Client Person'[organization_id],
+			                'Client Person'[person_id]
+			            )
+			        ),
+			        REMOVEFILTERS ( 'Client Person' ),
+			        TREATAS (
+			            servedFamilies,
+			            'Client Person'[organization_id],
+			            'Client Person'[family_id]
+			        ),
+			        NOT ISBLANK ( 'Client Person'[person_id] )
+			    )
+		formatString: 0
+		lineageTag: b38e9065-2b55-4abb-aeac-7316d99388c2
+
+	measure '# of People Supported PoP' =
+			
+			
+			/*
+			PoP = Period over Period
+			
+			Calculates the percentage change in People Supported
+			from the previous period to the current period.
+			
+			Returns the formatted percentage with a direction arrow.
+			Returns blank when the previous period count is blank
+			or zero.
+			*/
+			
+			VAR currentPeriod = [# of People Supported CP]
+			VAR previousPeriod = [# of People Supported PP]
+			VAR perc = DIVIDE ( currentPeriod - previousPeriod, previousPeriod )
+			
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ISBLANK ( perc ), BLANK (),
+			        perc >= 0, FORMAT ( perc, "+0%" ) & "▲",
+			        perc < 0, FORMAT ( perc, "0%" ) & "▼",
+			        "0%"
+			    )
+		lineageTag: fa6bb13d-9e98-467d-b00c-3677aba1a1f3
+
+	measure '# of Adults Supported CP' =
+			
+			/*
+			CP = Current Period
+			
+			Counts the number of unique adults in client families
+			with at least one Arrangement that started during the
+			selected timeframe.
+			
+			The count includes adults who were direct clients
+			and other adults in their families. Each adult is
+			counted once, even if their family had multiple
+			qualifying Arrangements.
+			
+			An Arrangement qualifies when it has a start date
+			within the selected timeframe, starts on or before
+			today, and is not Cancelled.
+			
+			The Client Type filter applies when identifying
+			qualifying Arrangements. All adults in the resulting
+			families are included in the supported count.
+			*/
+			
+			VAR startDate = [Selected Timeframe Start]
+			VAR endDate = [Selected Timeframe End]
+			VAR todayDate = TODAY ()
+			
+			VAR servedFamilies =
+			    CALCULATETABLE (
+			        SUMMARIZE (
+			            Arrangement,
+			            Arrangement[organization_id],
+			            Arrangement[family_id]
+			        ),
+			        Arrangement[started_utc] >= startDate,
+			        Arrangement[started_utc] < endDate + 1,
+			        Arrangement[started_utc] < todayDate + 1,
+			        NOT ISBLANK ( Arrangement[started_utc] ),
+			        Arrangement[phase] <> "Cancelled",
+			        NOT ISBLANK ( Arrangement[family_id] ),
+			        USERELATIONSHIP ( Arrangement[location_id], Location[location_id] )
+			    )
+			
+			RETURN
+			    CALCULATE (
+			        COUNTROWS (
+			            SUMMARIZE (
+			                'Client Person',
+			                'Client Person'[organization_id],
+			                'Client Person'[person_id]
+			            )
+			        ),
+			        REMOVEFILTERS ( 'Client Person' ),
+			        TREATAS (
+			            servedFamilies,
+			            'Client Person'[organization_id],
+			            'Client Person'[family_id]
+			        ),
+			        'Client Person'[person_type] = "Adult",
+			        NOT ISBLANK ( 'Client Person'[person_id] )
+			    )
+		formatString: 0
+		lineageTag: e13572a6-0af0-4ffa-89a3-d37985e39bb4
+
+	measure '# of Adults Supported PP' =
+			
+			
+			/*
+			PP = Previous Period
+			
+			Counts the number of unique adults in client families
+			with at least one Arrangement that started during the
+			previous period. The count includes adults who were
+			direct clients and other adults in their families.
+			
+			The previous period immediately precedes the selected
+			timeframe and has the same number of days.
+			
+			The same Arrangement eligibility, Client Type filter,
+			and person deduplication rules as Current Period apply.
+			The qualifying families are determined using Arrangement
+			start dates in the previous period.
+			*/
+			
+			VAR currentStartDate = [Selected Timeframe Start]
+			VAR currentEndDate = [Selected Timeframe End]
+			VAR todayDate = TODAY ()
+			VAR periodDays = DATEDIFF ( currentStartDate, currentEndDate, DAY ) + 1
+			VAR previousStartDate = currentStartDate - periodDays
+			VAR previousEndDate = currentStartDate - 1
+			
+			VAR servedFamilies =
+			    CALCULATETABLE (
+			        SUMMARIZE (
+			            Arrangement,
+			            Arrangement[organization_id],
+			            Arrangement[family_id]
+			        ),
+			        Arrangement[started_utc] >= previousStartDate,
+			        Arrangement[started_utc] < previousEndDate + 1,
+			        Arrangement[started_utc] < todayDate + 1,
+			        NOT ISBLANK ( Arrangement[started_utc] ),
+			        Arrangement[phase] <> "Cancelled",
+			        NOT ISBLANK ( Arrangement[family_id] ),
+			        USERELATIONSHIP ( Arrangement[location_id], Location[location_id] )
+			    )
+			
+			RETURN
+			    CALCULATE (
+			        COUNTROWS (
+			            SUMMARIZE (
+			                'Client Person',
+			                'Client Person'[organization_id],
+			                'Client Person'[person_id]
+			            )
+			        ),
+			        REMOVEFILTERS ( 'Client Person' ),
+			        TREATAS (
+			            servedFamilies,
+			            'Client Person'[organization_id],
+			            'Client Person'[family_id]
+			        ),
+			        'Client Person'[person_type] = "Adult",
+			        NOT ISBLANK ( 'Client Person'[person_id] )
+			    )
+		formatString: 0
+		lineageTag: b84f61de-f09d-4eb8-ad27-e5d3d0eb7860
+
+	measure '# of Adults Supported PoP' =
+			
+			
+			/*
+			PoP = Period over Period
+			
+			Calculates the percentage change in Adults Supported
+			from the previous period to the current period.
+			
+			Returns the formatted percentage with a direction arrow.
+			Returns blank when the previous period count is blank
+			or zero.
+			*/
+			
+			VAR currentPeriod = [# of Adults Supported CP]
+			VAR previousPeriod = [# of Adults Supported PP]
+			VAR perc = DIVIDE ( currentPeriod - previousPeriod, previousPeriod )
+			
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ISBLANK ( perc ), BLANK (),
+			        perc >= 0, FORMAT ( perc, "+0%" ) & "▲",
+			        perc < 0, FORMAT ( perc, "0%" ) & "▼",
+			        "0%"
+			    )
+		lineageTag: e8f4f389-36f9-4bc4-92b7-112ca524817b
+
+	measure '# of Children Supported CP' =
+			
+			
+			/*
+			CP = Current Period
+			
+			Counts the number of unique children in client families
+			with at least one Arrangement that started during the
+			selected timeframe.
+			
+			The count includes children who were direct clients
+			and other children in their families. Each child is
+			counted once, even if their family had multiple
+			qualifying Arrangements.
+			
+			An Arrangement qualifies when it has a start date
+			within the selected timeframe, starts on or before
+			today, and is not Cancelled.
+			
+			The Client Type filter applies when identifying
+			qualifying Arrangements. All children in the resulting
+			families are included in the supported count.
+			*/
+			
+			VAR startDate = [Selected Timeframe Start]
+			VAR endDate = [Selected Timeframe End]
+			VAR todayDate = TODAY ()
+			
+			VAR servedFamilies =
+			    CALCULATETABLE (
+			        SUMMARIZE (
+			            Arrangement,
+			            Arrangement[organization_id],
+			            Arrangement[family_id]
+			        ),
+			        Arrangement[started_utc] >= startDate,
+			        Arrangement[started_utc] < endDate + 1,
+			        Arrangement[started_utc] < todayDate + 1,
+			        NOT ISBLANK ( Arrangement[started_utc] ),
+			        Arrangement[phase] <> "Cancelled",
+			        NOT ISBLANK ( Arrangement[family_id] ),
+			        USERELATIONSHIP ( Arrangement[location_id], Location[location_id] )
+			    )
+			
+			RETURN
+			    CALCULATE (
+			        COUNTROWS (
+			            SUMMARIZE (
+			                'Client Person',
+			                'Client Person'[organization_id],
+			                'Client Person'[person_id]
+			            )
+			        ),
+			        REMOVEFILTERS ( 'Client Person' ),
+			        TREATAS (
+			            servedFamilies,
+			            'Client Person'[organization_id],
+			            'Client Person'[family_id]
+			        ),
+			        'Client Person'[person_type] = "Child",
+			        NOT ISBLANK ( 'Client Person'[person_id] )
+			    )
+		formatString: 0
+		lineageTag: 602f079d-d0fa-4e1d-8085-e4295275ee47
+
+	measure '# of Children Supported PP' =
+			
+			/*
+			PP = Previous Period
+			
+			Counts the number of unique children in client families
+			with at least one Arrangement that started during the
+			previous period. The count includes children who were
+			direct clients and other children in their families.
+			
+			The previous period immediately precedes the selected
+			timeframe and has the same number of days.
+			
+			The same Arrangement eligibility, Client Type filter,
+			and person deduplication rules as Current Period apply.
+			The qualifying families are determined using Arrangement
+			start dates in the previous period.
+			*/
+			
+			VAR currentStartDate = [Selected Timeframe Start]
+			VAR currentEndDate = [Selected Timeframe End]
+			VAR todayDate = TODAY ()
+			VAR periodDays = DATEDIFF ( currentStartDate, currentEndDate, DAY ) + 1
+			VAR previousStartDate = currentStartDate - periodDays
+			VAR previousEndDate = currentStartDate - 1
+			
+			VAR servedFamilies =
+			    CALCULATETABLE (
+			        SUMMARIZE (
+			            Arrangement,
+			            Arrangement[organization_id],
+			            Arrangement[family_id]
+			        ),
+			        Arrangement[started_utc] >= previousStartDate,
+			        Arrangement[started_utc] < previousEndDate + 1,
+			        Arrangement[started_utc] < todayDate + 1,
+			        NOT ISBLANK ( Arrangement[started_utc] ),
+			        Arrangement[phase] <> "Cancelled",
+			        NOT ISBLANK ( Arrangement[family_id] ),
+			        USERELATIONSHIP ( Arrangement[location_id], Location[location_id] )
+			    )
+			
+			RETURN
+			    CALCULATE (
+			        COUNTROWS (
+			            SUMMARIZE (
+			                'Client Person',
+			                'Client Person'[organization_id],
+			                'Client Person'[person_id]
+			            )
+			        ),
+			        REMOVEFILTERS ( 'Client Person' ),
+			        TREATAS (
+			            servedFamilies,
+			            'Client Person'[organization_id],
+			            'Client Person'[family_id]
+			        ),
+			        'Client Person'[person_type] = "Child",
+			        NOT ISBLANK ( 'Client Person'[person_id] )
+			    )
+		formatString: 0
+		lineageTag: 37a8d85c-5264-4a9b-a57c-2ecf6d696580
+
+	measure '# of Children Supported PoP' =
+			
+			
+			/*
+			PoP = Period over Period
+			
+			Calculates the percentage change in Children Supported
+			from the previous period to the current period.
+			
+			Returns the formatted percentage with a direction arrow.
+			Returns blank when the previous period count is blank
+			or zero.
+			*/
+			
+			VAR currentPeriod = [# of Children Supported CP]
+			VAR previousPeriod = [# of Children Supported PP]
+			VAR perc = DIVIDE ( currentPeriod - previousPeriod, previousPeriod )
+			
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ISBLANK ( perc ), BLANK (),
+			        perc >= 0, FORMAT ( perc, "+0%" ) & "▲",
+			        perc < 0, FORMAT ( perc, "0%" ) & "▼",
+			        "0%"
+			    )
+		lineageTag: 50d1f5bc-f1c0-45ce-b4c7-40f3c2dd9a5e
+
+	measure '# of Adults/Children Supported CP' = "Adults: " & FORMAT([# of Adults Supported CP], "0") & " | Children: " & FORMAT([# of Children Supported CP], "0")
+		lineageTag: 89f418e0-23f6-48a5-8d13-75c5e60a4d12
+
+	measure '# of People Served Label' = "Includes people served directly"
+		lineageTag: 8b19bb00-2159-460b-b249-108b926cb3a6
+
 	column arrangement_id
 		dataType: string
 		displayFolder: _columns

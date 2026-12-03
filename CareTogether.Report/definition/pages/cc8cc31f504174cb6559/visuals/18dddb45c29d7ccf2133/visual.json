@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "18dddb45c29d7ccf2133",
   "position": {
     "x": 970,
@@ -43,7 +43,7 @@
               },
               "queryRef": "Date.Month Name Short",
               "nativeQueryRef": "Month",
-              "active": true,
+              "active": false,
               "displayName": "Month"
             },
             {
@@ -74,27 +74,12 @@
                       "Entity": "Arrangement"
                     }
                   },
-                  "Property": "# of Arrangements Requested CP"
-                }
-              },
-              "queryRef": "Arrangement.# of Arrangements Requested CP",
-              "nativeQueryRef": "Requested",
-              "displayName": "Requested"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Arrangement"
-                    }
-                  },
                   "Property": "# of Arrangements Started CP"
                 }
               },
               "queryRef": "Arrangement.# of Arrangements Started CP",
-              "nativeQueryRef": "Started",
-              "displayName": "Started"
+              "nativeQueryRef": "Arrangements Started",
+              "displayName": "Arrangements Started"
             },
             {
               "field": {
@@ -108,8 +93,38 @@
                 }
               },
               "queryRef": "Arrangement.# of Families Served CP",
-              "nativeQueryRef": "Families Served",
-              "displayName": "Families Served"
+              "nativeQueryRef": "Families Reached",
+              "displayName": "Families Reached"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Arrangement"
+                    }
+                  },
+                  "Property": "# of Adults Supported CP"
+                }
+              },
+              "queryRef": "Arrangement.# of Adults Supported CP",
+              "nativeQueryRef": "Adults Supported",
+              "displayName": "Adults Supported"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Arrangement"
+                    }
+                  },
+                  "Property": "# of Children Supported CP"
+                }
+              },
+              "queryRef": "Arrangement.# of Children Supported CP",
+              "nativeQueryRef": "Children Supported",
+              "displayName": "Children Supported"
             }
           ]
         }
@@ -279,6 +294,20 @@
                   "Value": "'Categorical'"
                 }
               }
+            },
+            "maxMarginFactor": {
+              "expr": {
+                "Literal": {
+                  "Value": "50L"
+                }
+              }
+            },
+            "innerPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "20L"
+                }
+              }
             }
           }
         }
@@ -313,6 +342,19 @@
           },
           "selector": {
             "metadata": "Arrangement.# of Arrangements Started CP"
+          }
+        }
+      ],
+      "layout": [
+        {
+          "properties": {
+            "clusteredGapSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "5D"
+                }
+              }
+            }
           }
         }
       ]
@@ -393,5 +435,107 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "b8a5e2eb1cb350e64638",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Date"
+              }
+            },
+            "Property": "Year"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "e05c8dfad2f062c92d94",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Date"
+              }
+            },
+            "Property": "Month Name Short"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "5cf4c8137210491ba4ab",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Date"
+              }
+            },
+            "Property": "Day of Month Number"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "537606bc6c4b6dc5058f",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Arrangement"
+              }
+            },
+            "Property": "# of Arrangements Started CP"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "b841e7147d7295209a77",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Arrangement"
+              }
+            },
+            "Property": "# of Families Served CP"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "3fe36230a34ac9596bf1",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Arrangement"
+              }
+            },
+            "Property": "# of Adults Supported CP"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "c454078faf06f34dbe4f",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Arrangement"
+              }
+            },
+            "Property": "# of Children Supported CP"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }
