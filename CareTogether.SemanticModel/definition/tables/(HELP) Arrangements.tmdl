@@ -24,11 +24,14 @@ table '(HELP) Arrangements'
 			    "STARTED",
 			        [(HTML) Help - Started],
 			
-			    "FAMILIES_SERVED",
-			        [(HTML) Help - Families Served],
+			    "FAMILIES_REACHED",
+			        [(HTML) Help - Families Reached],
 			
-			    "PEOPLE_SERVED",
-			        [(HTML) Help - People Served],
+			    "PEOPLE_SUPPORTED_DIRECTLY",
+			        [(HTML) Help - People Supported Directly],
+			    
+			    "TOTAL_PEOPLE_SUPPORTED",
+			        [(HTML) Help - Total People Supported],
 			
 			    "AVG_TIME_TO_START",
 			        [(HTML) Help - Avg. Time to Start],
@@ -146,7 +149,7 @@ table '(HELP) Arrangements'
 		displayFolder: HTML
 		lineageTag: 5fb0ecf5-d61a-4ab5-bf01-712250457392
 
-	measure '(HTML) Help - Families Served' = ```
+	measure '(HTML) Help - Families Reached' =
 			
 			"
 			<div style='width:100%;height:100%;box-sizing:border-box;padding:18px;font-family:Arial,sans-serif;color:#333333;background:#FFFFFF;'>
@@ -154,12 +157,12 @@ table '(HELP) Arrangements'
 			    <!-- HEADER -->
 			    <div style='display:flex;align-items:center;gap:8px;margin-bottom:14px;'>
 			        <div style='width:22px;height:22px;flex:0 0 22px;display:flex;align-items:center;justify-content:center;background:#F2F2F2;border-radius:50%;font-size:12px;font-weight:700;'>i</div>
-			        <div style='font-size:15px;font-weight:700;line-height:1.2;'>Families Served</div>
+			        <div style='font-size:15px;font-weight:700;line-height:1.2;'>Families Reached</div>
 			    </div>
 			
 			    <!-- DESCRIPTION -->
 			    <div style='font-size:11px;line-height:1.5;margin-bottom:16px;'>
-			        Shows the number of <b>unique Families</b> associated with Arrangements that started during the selected timeframe.
+			        Shows how many <b>unique families</b> had at least one member who was the direct client of an Arrangement that started during the selected period.
 			    </div>
 			
 			    <!-- CALCULATION -->
@@ -167,30 +170,28 @@ table '(HELP) Arrangements'
 			        How is it calculated?
 			    </div>
 			    <div style='font-size:11px;line-height:1.5;margin-bottom:16px;'>
-			        Families are counted once based on their unique Family ID. The timeframe is applied to the associated Arrangement's <b>Start Date</b>.
+			        The selected period is applied to the Arrangement's <b>Start Date</b>. Cancelled Arrangements are excluded, and each family is counted once within the selected period.
 			    </div>
 			
 			    <!-- INFO BOX -->
 			    <div style='width:100%;box-sizing:border-box;background:#F5F5F5;border-radius:7px;padding:11px 12px;'>
-			        <div style='font-size:10px;font-weight:700;margin-bottom:5px;'>Why count unique Families?</div>
+			        <div style='font-size:10px;font-weight:700;margin-bottom:5px;'>Example</div>
 			        <div style='font-size:10px;line-height:1.5;color:#555555;'>
-			            A Family may have multiple Arrangements. Counting unique Families avoids counting the same Family more than once within the selected timeframe.
+			            If two children from the same family each start an Arrangement during the selected period, they count as <b>one family reached</b>.
 			        </div>
 			    </div>
 			
 			    <!-- NOTE -->
 			    <div style='margin-top:14px;padding-top:12px;border-top:1px solid #E5E5E5;font-size:10px;line-height:1.45;color:#666666;'>
-			        <b>Important:</b> this metric measures Families associated with Arrangements started in the period, not all Families receiving ongoing services.
+			        <b>Reporting period:</b> A family is counted in the selected period only if at least one qualifying Arrangement started in that period.
 			    </div>
 			
 			</div>
 			"
-			
-			```
 		displayFolder: HTML
 		lineageTag: aad10222-d004-48ad-b12c-a9f57619a3a7
 
-	measure '(HTML) Help - People Served' = ```
+	measure '(HTML) Help - People Supported Directly' =
 			
 			"
 			<div style='width:100%;height:100%;box-sizing:border-box;padding:18px;font-family:Arial,sans-serif;color:#333333;background:#FFFFFF;'>
@@ -198,7 +199,7 @@ table '(HELP) Arrangements'
 			    <!-- HEADER -->
 			    <div style='display:flex;align-items:center;gap:8px;margin-bottom:14px;'>
 			        <div style='width:22px;height:22px;flex:0 0 22px;display:flex;align-items:center;justify-content:center;background:#F2F2F2;border-radius:50%;font-size:12px;font-weight:700;'>i</div>
-			        <div style='font-size:15px;font-weight:700;line-height:1.2;'>People Served</div>
+			        <div style='font-size:15px;font-weight:700;line-height:1.2;'>People Supported Directly</div>
 			    </div>
 			
 			    <!-- DESCRIPTION -->
@@ -229,8 +230,6 @@ table '(HELP) Arrangements'
 			
 			</div>
 			"
-			
-			```
 		displayFolder: HTML
 		lineageTag: 696ee799-b011-4ef1-822e-26a36b2f3dba
 
@@ -727,6 +726,48 @@ table '(HELP) Arrangements'
 		displayFolder: HTML
 		lineageTag: d8698b99-fcab-41a8-820f-5c55f52dc0a3
 
+	measure '(HTML) Help - Total People Supported' =
+			
+			"
+			<div style='width:100%;height:100%;box-sizing:border-box;padding:18px;font-family:Arial,sans-serif;color:#333333;background:#FFFFFF;'>
+			
+			    <!-- HEADER -->
+			    <div style='display:flex;align-items:center;gap:8px;margin-bottom:14px;'>
+			        <div style='width:22px;height:22px;flex:0 0 22px;display:flex;align-items:center;justify-content:center;background:#F2F2F2;border-radius:50%;font-size:12px;font-weight:700;'>i</div>
+			        <div style='font-size:15px;font-weight:700;line-height:1.2;'>Total People Supported</div>
+			    </div>
+			
+			    <!-- DESCRIPTION -->
+			    <div style='font-size:11px;line-height:1.5;margin-bottom:16px;'>
+			        Counts <b>everyone in the families reached</b> during the selected period, including direct clients and other members of their families.
+			    </div>
+			
+			    <!-- CALCULATION -->
+			    <div style='font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;color:#666666;margin-bottom:6px;'>
+			        How is it calculated?
+			    </div>
+			    <div style='font-size:11px;line-height:1.5;margin-bottom:16px;'>
+			        First, we identify families with at least one Arrangement that started during the selected period. Cancelled Arrangements are excluded. Then we count each person in those families <b>once</b>, even if their family had multiple Arrangements.
+			    </div>
+			
+			    <!-- BREAKDOWN -->
+			    <div style='width:100%;box-sizing:border-box;background:#F5F5F5;border-radius:7px;padding:11px 12px;'>
+			        <div style='font-size:10px;font-weight:700;margin-bottom:5px;'>Adults and children</div>
+			        <div style='font-size:10px;line-height:1.5;color:#555555;'>
+			            The breakdown uses each person's recorded type, <b>Adult</b> or <b>Child</b>. For example, if one child in a family of two adults and two children was the direct client, the card shows <b>4 people supported</b>: 2 adults and 2 children.
+			        </div>
+			    </div>
+			
+			    <!-- NOTE -->
+			    <div style='margin-top:14px;padding-top:12px;border-top:1px solid #E5E5E5;font-size:10px;line-height:1.45;color:#666666;'>
+			        <b>Client Type filter:</b> This filter applies to the direct clients whose Arrangements identify the families reached. The breakdown still includes both adults and children in those families.
+			    </div>
+			
+			</div>
+			"
+		displayFolder: HTML
+		lineageTag: f08fffc3-f91e-4886-9bad-b0e78aa0a078
+
 	column 'Help ID'
 		lineageTag: dd216a7b-b517-424a-8138-4dc4a4623377
 		summarizeBy: none
@@ -744,8 +785,9 @@ table '(HELP) Arrangements'
 				    {
 				        {"REQUESTED"},
 				        {"STARTED"},
-				        {"FAMILIES_SERVED"},
-				        {"PEOPLE_SERVED"},
+				        {"FAMILIES_REACHED"},
+				        {"PEOPLE_SUPPORTED_DIRECTLY"},
+				        {"TOTAL_PEOPLE_SUPPORTED"},
 				        {"AVG_TIME_TO_START"},
 				        {"AVG_DURATION"},
 				        {"ARRANGEMENTS_BY_TYPE"},

@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "12e1a9db64c7f65db004",
   "position": {
-    "x": 489,
-    "y": 251,
+    "x": 489.23076923076923,
+    "y": 250.76923076923077,
     "z": 11000,
-    "height": 472,
-    "width": 469,
+    "height": 472.30769230769226,
+    "width": 421.53846153846155,
     "tabOrder": 11000
   },
   "visual": {
@@ -42,21 +42,21 @@
             "zoom": {
               "expr": {
                 "Literal": {
-                  "Value": "0.59D"
+                  "Value": "1.01D"
                 }
               }
             },
             "centerLatitude": {
               "expr": {
                 "Literal": {
-                  "Value": "34.7648566493515D"
+                  "Value": "7.339647211733151D"
                 }
               }
             },
             "centerLongitude": {
               "expr": {
                 "Literal": {
-                  "Value": "-8.969039707275385D"
+                  "Value": "-39.41392663984192D"
                 }
               }
             },
@@ -378,6 +378,20 @@
         "howCreated": "User",
         "isHiddenInViewMode": true,
         "isLockedInViewMode": true
+      },
+      {
+        "name": "b2c747be7f76a5e9d2b9",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Client Family"
+              }
+            },
+            "Property": "azure_geo_location"
+          }
+        },
+        "type": "Categorical"
       }
     ]
   }

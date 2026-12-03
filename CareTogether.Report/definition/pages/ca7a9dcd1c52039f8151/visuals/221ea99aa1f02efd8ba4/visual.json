@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "221ea99aa1f02efd8ba4",
   "position": {
     "x": 835.43442684322565,
@@ -743,90 +743,6 @@
           ]
         },
         "howCreated": "User"
-      },
-      {
-        "name": "57418ff7c0ea8c57b80c",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Client Family"
-              }
-            },
-            "Property": "family_name"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "d41d099c34210be5e632",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Cases"
-              }
-            },
-            "Property": "referral_source"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "df56542fd003404080db",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Cases"
-              }
-            },
-            "Property": "primary_reason_for_referral"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "28aa5e19b3baa2095146",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Cases"
-              }
-            },
-            "Property": "opened"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "1ddab98261e02c2c1e29",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Cases"
-              }
-            },
-            "Property": "closed"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "a64d3209ab07d23961a7",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Cases"
-              }
-            },
-            "Property": "Volunteers & Roles"
-          }
-        },
-        "type": "Categorical"
       }
     ]
   }

@@ -803,6 +803,7 @@ table 'Child Location Record'
 
 	column arrangement_type
 		dataType: string
+		displayFolder: _columns
 		lineageTag: 579e96c3-6e6e-4fb8-a591-fb0f3b679794
 		summarizeBy: none
 		sourceColumn: arrangement_type
@@ -811,6 +812,7 @@ table 'Child Location Record'
 
 	column child_person_name
 		dataType: string
+		displayFolder: _columns
 		lineageTag: 9a080a5d-baf5-4906-8777-7368b8f84cbe
 		summarizeBy: none
 		sourceColumn: child_person_name
@@ -819,6 +821,7 @@ table 'Child Location Record'
 
 	column child_family_name
 		dataType: string
+		displayFolder: _columns
 		lineageTag: d7123a68-070e-4960-a715-b8da395b7d8a
 		summarizeBy: none
 		sourceColumn: child_family_name
@@ -827,6 +830,7 @@ table 'Child Location Record'
 
 	column family_name
 		dataType: string
+		displayFolder: _columns
 		lineageTag: 761ded1f-d525-4c23-8909-348be0c731f1
 		summarizeBy: none
 		sourceColumn: family_name

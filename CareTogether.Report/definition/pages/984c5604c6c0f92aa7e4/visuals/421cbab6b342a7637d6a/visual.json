@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "421cbab6b342a7637d6a",
   "position": {
     "x": 844.16666666666674,
@@ -55,21 +55,21 @@
             "zoom": {
               "expr": {
                 "Literal": {
-                  "Value": "2.28D"
+                  "Value": "0.71D"
                 }
               }
             },
             "centerLatitude": {
               "expr": {
                 "Literal": {
-                  "Value": "38.61106327787655D"
+                  "Value": "15.5129744725064D"
                 }
               }
             },
             "centerLongitude": {
               "expr": {
                 "Literal": {
-                  "Value": "-93.735849D"
+                  "Value": "-8.472130083550951D"
                 }
               }
             },

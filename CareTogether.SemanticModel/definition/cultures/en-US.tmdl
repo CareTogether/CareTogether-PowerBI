@@ -2647,12 +2647,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "name": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        },
-			        {
 			          "first_name": {
 			            "Type": "Noun",
 			            "State": "Generated",
@@ -2709,8 +2703,7 @@ cultureInfo en-US
 			            "Weight": 0.582
 			          }
 			        }
-			      ],
-			      "NameType": "Name"
+			      ]
 			    },
 			    "volunteer_person.last_name": {
 			      "Definition": {
@@ -2724,12 +2717,6 @@ cultureInfo en-US
 			        {
 			          "last name": {
 			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "name": {
-			            "State": "Generated",
-			            "Weight": 0.97
 			          }
 			        },
 			        {
@@ -2839,8 +2826,7 @@ cultureInfo en-US
 			            "Weight": 0.582
 			          }
 			        }
-			      ],
-			      "NameType": "Name"
+			      ]
 			    },
 			    "volunteer_person.full_name": {
 			      "Definition": {
@@ -3262,12 +3248,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "name": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        },
-			        {
 			          "family_name": {
 			            "Type": "Noun",
 			            "State": "Generated",
@@ -3380,8 +3360,7 @@ cultureInfo en-US
 			            "Weight": 0.466
 			          }
 			        }
-			      ],
-			      "NameType": "Name"
+			      ]
 			    },
 			    "volunteer_person.email": {
 			      "Definition": {
@@ -16491,12 +16470,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "name": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        },
-			        {
 			          "first_name": {
 			            "Type": "Noun",
 			            "State": "Generated",
@@ -16553,8 +16526,7 @@ cultureInfo en-US
 			            "Weight": 0.582
 			          }
 			        }
-			      ],
-			      "NameType": "Name"
+			      ]
 			    },
 			    "client_person.last_name": {
 			      "Definition": {
@@ -16568,12 +16540,6 @@ cultureInfo en-US
 			        {
 			          "last name": {
 			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "name": {
-			            "State": "Generated",
-			            "Weight": 0.97
 			          }
 			        },
 			        {
@@ -16683,8 +16649,7 @@ cultureInfo en-US
 			            "Weight": 0.582
 			          }
 			        }
-			      ],
-			      "NameType": "Name"
+			      ]
 			    },
 			    "client_person.full_name": {
 			      "Definition": {
@@ -17116,12 +17081,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "name": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        },
-			        {
 			          "family_name": {
 			            "Type": "Noun",
 			            "State": "Generated",
@@ -17244,8 +17203,7 @@ cultureInfo en-US
 			            "Weight": 0.9
 			          }
 			        }
-			      ],
-			      "NameType": "Name"
+			      ]
 			    },
 			    "client_person.email": {
 			      "Definition": {
@@ -19320,6 +19278,16 @@ cultureInfo en-US
 			          }
 			        },
 			        {
+			          "Opened Cases": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
 			          "Opened": {
 			            "State": "Suggested",
 			            "Source": {
@@ -19341,7 +19309,8 @@ cultureInfo en-US
 			      "Terms": [
 			        {
 			          "close reason": {
-			            "State": "Generated"
+			            "State": "Generated",
+			            "Weight": 0.87
 			          }
 			        },
 			        {
@@ -19461,11 +19430,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "close reason name": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
 			          "close_reason": {
 			            "Type": "Noun",
 			            "State": "Generated",
@@ -19572,8 +19536,7 @@ cultureInfo en-US
 			            "Weight": 0.475
 			          }
 			        }
-			      ],
-			      "NameType": "Name"
+			      ]
 			    },
 			    "close_reason.organization_id": {
 			      "Definition": {
@@ -20229,12 +20192,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "name": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        },
-			        {
 			          "role_name": {
 			            "Type": "Noun",
 			            "State": "Generated",
@@ -20281,8 +20238,7 @@ cultureInfo en-US
 			            "Weight": 0.727
 			          }
 			        }
-			      ],
-			      "NameType": "Name"
+			      ]
 			    },
 			    "role.role_uid": {
 			      "Definition": {
@@ -23715,6 +23671,16 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
+			        },
+			        {
+			          "People Served Directly": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -25673,16 +25639,6 @@ cultureInfo en-US
 			              "Agent": "Thesaurus"
 			            },
 			            "Weight": 0.757
-			          }
-			        },
-			        {
-			          "Cases Closed": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
 			          }
 			        },
 			        {
@@ -29974,6 +29930,16 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
+			        },
+			        {
+			          "Families Reached": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -30824,44 +30790,44 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "HELP_arrangement.HTML_help__families_served": {
+			    "HELP_arrangement.HTML_help__families_reached": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "(HELP) Arrangements",
-			          "ConceptualProperty": "(HTML) Help - Families Served"
+			          "ConceptualProperty": "(HTML) Help - Families Reached"
 			        }
 			      },
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "(HTML) help - families served": {
+			          "(HTML) help - families reached": {
 			            "State": "Generated"
 			          }
 			        },
 			        {
-			          "(HTML) help families served": {
+			          "(HTML) help families reached": {
 			            "State": "Generated",
 			            "Weight": 0.97
 			          }
 			        }
 			      ]
 			    },
-			    "HELP_arrangement.HTML_help__people_served": {
+			    "HELP_arrangement.HTML_help__people_supported_directly": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "(HELP) Arrangements",
-			          "ConceptualProperty": "(HTML) Help - People Served"
+			          "ConceptualProperty": "(HTML) Help - People Supported Directly"
 			        }
 			      },
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "(HTML) help - people served": {
+			          "(HTML) help - people supported directly": {
 			            "State": "Generated"
 			          }
 			        },
 			        {
-			          "(HTML) help people served": {
+			          "(HTML) help people supported directly": {
 			            "State": "Generated",
 			            "Weight": 0.97
 			          }
@@ -31302,16 +31268,6 @@ cultureInfo en-US
 			          "# of first time children cared for CP": {
 			            "State": "Generated",
 			            "Weight": 0.97
-			          }
-			        },
-			        {
-			          "First-Time Children For": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
 			          }
 			        },
 			        {
@@ -37661,12 +37617,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "name": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        },
-			        {
 			          "requirement_name": {
 			            "Type": "Noun",
 			            "State": "Generated",
@@ -37779,8 +37729,7 @@ cultureInfo en-US
 			            "Weight": 0.476
 			          }
 			        }
-			      ],
-			      "NameType": "Name"
+			      ]
 			    },
 			    "volunteer_family_role_requirement.status": {
 			      "Definition": {
@@ -38700,12 +38649,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "name": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        },
-			        {
 			          "requirement_name": {
 			            "Type": "Noun",
 			            "State": "Generated",
@@ -38818,8 +38761,7 @@ cultureInfo en-US
 			            "Weight": 0.476
 			          }
 			        }
-			      ],
-			      "NameType": "Name"
+			      ]
 			    },
 			    "volunteer_person_role_requirement.status": {
 			      "Definition": {
@@ -41455,9 +41397,3242 @@ cultureInfo en-US
 			          }
 			        }
 			      ]
+			    },
+			    "child_location_record.arrangement_type": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Child Location Record",
+			          "ConceptualProperty": "arrangement_type"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "arrangement type": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "arrangement_type": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "arrangement category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "arrangement genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "arrangement manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "arrangement variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "arrangement brand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "arrangement class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "arrangement kind": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "arrangement style": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "arrangement form": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "arrangement grouping": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "child_location_record.child_person_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Child Location Record",
+			          "ConceptualProperty": "child_person_name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "child person name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "child_person_name": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "person": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "child person": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "child person nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "child person title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "child person label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "child person tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "child creature": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "creature": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "child being": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "child individual": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "child one": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "child soul": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "Child": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "child_location_record.child_family_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Child Location Record",
+			          "ConceptualProperty": "child_family_name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "child family name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "child_family_name": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "family": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "child family": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "child family nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "child family title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "child family label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "child family tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "domestic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "household": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "personal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "intimate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "private": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "child clan": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        }
+			      ]
+			    },
+			    "child_location_record.family_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Child Location Record",
+			          "ConceptualProperty": "family_name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "family name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "family_name": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "family": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "family nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "family title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "family label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "family tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "domestic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "household": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "personal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "intimate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "private": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "clan": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "Volunteer Family": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "HELP_community": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "(HELP) Communities"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "(HELP) community": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "(help) society": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+			          }
+			        },
+			        {
+			          "(help) person": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+			          }
+			        },
+			        {
+			          "(help) population": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+			          }
+			        },
+			        {
+			          "(help) group": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        },
+			        {
+			          "(help) public": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        }
+			      ]
+			    },
+			    "HELP_community.help_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "(HELP) Communities",
+			          "ConceptualProperty": "Help ID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "help ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "help": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "help identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "help identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "help identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "help credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "assistance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "relief": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "aid": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "benefit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "support": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "service": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "HELP_community.HTML_help__communities": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "(HELP) Communities",
+			          "ConceptualProperty": "(HTML) Help - Communities"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "(HTML) help - communities": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "(HTML) help communities": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "(html) help society": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "(html) help person": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "(html) help population": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "(html) help group": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.504
+			          }
+			        },
+			        {
+			          "(html) help public": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.504
+			          }
+			        },
+			        {
+			          "(html) help village": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.469
+			          }
+			        },
+			        {
+			          "(html) help hamlet": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.469
+			          }
+			        },
+			        {
+			          "(html) help neighborhood": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.455
+			          }
+			        },
+			        {
+			          "(html) help area": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.455
+			          }
+			        },
+			        {
+			          "(html) help district": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.455
+			          }
+			        }
+			      ]
+			    },
+			    "HELP_community.HTML_help__dynamic_popup__communities": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "(HELP) Communities",
+			          "ConceptualProperty": "(HTML) Help - Dynamic Pop-up - Communities"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "(HTML) help - dynamic pop-up - communities": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "(HTML) help dynamic pop up communities": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "HELP_community.HTML_help__communities_with_participation": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "(HELP) Communities",
+			          "ConceptualProperty": "(HTML) Help - Communities with Participation"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "(HTML) help - communities with participation": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "(HTML) help communities with participation": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "HELP_community.HTML_help__arrangements_supported": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "(HELP) Communities",
+			          "ConceptualProperty": "(HTML) Help - Arrangements Supported"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "(HTML) help - arrangements supported": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "(HTML) help arrangements supported": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "HELP_community.HTML_help__community_days_of_care": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "(HELP) Communities",
+			          "ConceptualProperty": "(HTML) Help - Community Days of Care"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "(HTML) help - community days of care": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "(HTML) help community days of care": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "HELP_community.HTML_help__community_nights_of_care": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "(HELP) Communities",
+			          "ConceptualProperty": "(HTML) Help - Community Nights of Care"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "(HTML) help - community nights of care": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "(HTML) help community nights of care": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "HELP_community.HTML_help__community_avg__arrangement_duration": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "(HELP) Communities",
+			          "ConceptualProperty": "(HTML) Help - Community Avg. Arrangement Duration"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "(HTML) help - community avg. arrangement duration": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "(HTML) help community avg. arrangement duration": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "HELP_community.HTML_help__community_contribution": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "(HELP) Communities",
+			          "ConceptualProperty": "(HTML) Help - Community Contribution"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "(HTML) help - community contribution": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "(HTML) help community contribution": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "child_location_record_expanded.days_nights_of_care": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Child Location Record Expanded",
+			          "ConceptualProperty": "# Days/Nights of Care"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# days/nights of care": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "# days": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "# days nights of care": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "nights": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "no day night of care": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "num day night of care": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "number day night of care": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "no day": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "num day": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "number day": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "# day dark of care": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.504
+			          }
+			        },
+			        {
+			          "# day dusk of care": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.504
+			          }
+			        },
+			        {
+			          "# existence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "# being": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "Days / Nights of Care": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Days/Nights of Care": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "arrangement.of_families_supported_CP": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Arrangement",
+			          "ConceptualProperty": "# of Families Supported CP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# of families supported CP": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no of family supported cp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "num of family supported cp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "number of family supported cp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        }
+			      ]
+			    },
+			    "arrangement.of_families_supported_PP": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Arrangement",
+			          "ConceptualProperty": "# of Families Supported PP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# of families supported PP": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no of family supported pp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "num of family supported pp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "number of family supported pp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        }
+			      ]
+			    },
+			    "arrangement.of_families_supported_PoP": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Arrangement",
+			          "ConceptualProperty": "# of Families Supported PoP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# of families supported PoP": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no of family supported pop": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "num of family supported pop": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "number of family supported pop": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        }
+			      ]
+			    },
+			    "arrangement.of_people_supported_CP": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Arrangement",
+			          "ConceptualProperty": "# of People Supported CP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# of people supported CP": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no of person supported cp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "num of person supported cp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "number of person supported cp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "Total People Supported": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "arrangement.of_people_supported_PP": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Arrangement",
+			          "ConceptualProperty": "# of People Supported PP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# of people supported PP": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no of person supported pp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "num of person supported pp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "number of person supported pp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        }
+			      ]
+			    },
+			    "arrangement.of_people_supported_PoP": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Arrangement",
+			          "ConceptualProperty": "# of People Supported PoP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# of people supported PoP": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no of person supported pop": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "num of person supported pop": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "number of person supported pop": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        }
+			      ]
+			    },
+			    "arrangement.of_adults_supported_CP": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Arrangement",
+			          "ConceptualProperty": "# of Adults Supported CP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# of adults supported CP": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no of adult supported cp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "num of adult supported cp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "number of adult supported cp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "Adults Supported": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "arrangement.of_adults_supported_PP": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Arrangement",
+			          "ConceptualProperty": "# of Adults Supported PP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# of adults supported PP": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no of adult supported pp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "num of adult supported pp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "number of adult supported pp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        }
+			      ]
+			    },
+			    "arrangement.of_adults_supported_PoP": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Arrangement",
+			          "ConceptualProperty": "# of Adults Supported PoP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# of adults supported PoP": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no of adult supported pop": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "num of adult supported pop": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "number of adult supported pop": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        }
+			      ]
+			    },
+			    "arrangement.of_children_supported_CP": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Arrangement",
+			          "ConceptualProperty": "# of Children Supported CP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# of children supported CP": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no of child supported cp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "num of child supported cp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "number of child supported cp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "Children Supported": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "arrangement.of_children_supported_PP": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Arrangement",
+			          "ConceptualProperty": "# of Children Supported PP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# of children supported PP": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no of child supported pp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "num of child supported pp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "number of child supported pp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        }
+			      ]
+			    },
+			    "arrangement.of_children_supported_PoP": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Arrangement",
+			          "ConceptualProperty": "# of Children Supported PoP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# of children supported PoP": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no of child supported pop": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "num of child supported pop": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "number of child supported pop": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        }
+			      ]
+			    },
+			    "arrangement.of_adults_children_supported_CP": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Arrangement",
+			          "ConceptualProperty": "# of Adults/Children Supported CP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# of adults/children supported CP": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "# of adults": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "# of adults children supported CP": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "children supported CP": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "no of adult": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "num of adult": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "number of adult": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "arrangement.of_people_served_label": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Arrangement",
+			          "ConceptualProperty": "# of People Served Label"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# of people served label": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no of person served label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "num of person served label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "number of person served label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "# of person served sticker": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.624
+			          }
+			        },
+			        {
+			          "# of person served tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "# of person served decal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "# of person served name tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.503
+			          }
+			        }
+			      ]
+			    },
+			    "HELP_arrangement.HTML_help__total_people_supported": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "(HELP) Arrangements",
+			          "ConceptualProperty": "(HTML) Help - Total People Supported"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "(HTML) help - total people supported": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "(HTML) help total people supported": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
 			    }
 			  },
 			  "Relationships": {
+			    "client_person_has_arrangement_of_adults_children_supported_CP": {
+			      "Binding": {
+			        "ConceptualEntity": "Client Person"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "client_person": {
+			          "Target": {
+			            "Entity": "client_person"
+			          }
+			        },
+			        "arrangement.of_adults_children_supported_CP": {
+			          "Target": {
+			            "Entity": "arrangement.of_adults_children_supported_CP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "client_person"
+			            },
+			            "Object": {
+			              "Role": "arrangement.of_adults_children_supported_CP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "client_people_have__of_adults_children_supported_CP"
+			        }
+			      ]
+			    },
+			    "client_person_has_arrangement_of_children_supported_PoP": {
+			      "Binding": {
+			        "ConceptualEntity": "Client Person"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "client_person": {
+			          "Target": {
+			            "Entity": "client_person"
+			          }
+			        },
+			        "arrangement.of_children_supported_PoP": {
+			          "Target": {
+			            "Entity": "arrangement.of_children_supported_PoP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "client_person"
+			            },
+			            "Object": {
+			              "Role": "arrangement.of_children_supported_PoP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "client_people_have__of_children_supported_PoP"
+			        }
+			      ]
+			    },
+			    "client_person_has_arrangement_of_children_supported_PP": {
+			      "Binding": {
+			        "ConceptualEntity": "Client Person"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "client_person": {
+			          "Target": {
+			            "Entity": "client_person"
+			          }
+			        },
+			        "arrangement.of_children_supported_PP": {
+			          "Target": {
+			            "Entity": "arrangement.of_children_supported_PP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "client_person"
+			            },
+			            "Object": {
+			              "Role": "arrangement.of_children_supported_PP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "client_people_have__of_children_supported_PP"
+			        }
+			      ]
+			    },
+			    "client_person_has_arrangement_of_children_supported_CP": {
+			      "Binding": {
+			        "ConceptualEntity": "Client Person"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "client_person": {
+			          "Target": {
+			            "Entity": "client_person"
+			          }
+			        },
+			        "arrangement.of_children_supported_CP": {
+			          "Target": {
+			            "Entity": "arrangement.of_children_supported_CP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "client_person"
+			            },
+			            "Object": {
+			              "Role": "arrangement.of_children_supported_CP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "client_people_have__of_children_supported_CP"
+			        }
+			      ]
+			    },
+			    "client_person_has_arrangement_of_adults_supported_PoP": {
+			      "Binding": {
+			        "ConceptualEntity": "Client Person"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "client_person": {
+			          "Target": {
+			            "Entity": "client_person"
+			          }
+			        },
+			        "arrangement.of_adults_supported_PoP": {
+			          "Target": {
+			            "Entity": "arrangement.of_adults_supported_PoP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "client_person"
+			            },
+			            "Object": {
+			              "Role": "arrangement.of_adults_supported_PoP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "client_people_have__of_adults_supported_PoP"
+			        }
+			      ]
+			    },
+			    "client_person_has_arrangement_of_adults_supported_PP": {
+			      "Binding": {
+			        "ConceptualEntity": "Client Person"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "client_person": {
+			          "Target": {
+			            "Entity": "client_person"
+			          }
+			        },
+			        "arrangement.of_adults_supported_PP": {
+			          "Target": {
+			            "Entity": "arrangement.of_adults_supported_PP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "client_person"
+			            },
+			            "Object": {
+			              "Role": "arrangement.of_adults_supported_PP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "client_people_have__of_adults_supported_PP"
+			        }
+			      ]
+			    },
+			    "client_person_has_arrangement_of_adults_supported_CP": {
+			      "Binding": {
+			        "ConceptualEntity": "Client Person"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "client_person": {
+			          "Target": {
+			            "Entity": "client_person"
+			          }
+			        },
+			        "arrangement.of_adults_supported_CP": {
+			          "Target": {
+			            "Entity": "arrangement.of_adults_supported_CP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "client_person"
+			            },
+			            "Object": {
+			              "Role": "arrangement.of_adults_supported_CP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "client_people_have__of_adults_supported_CP"
+			        }
+			      ]
+			    },
+			    "client_person_has_arrangement_of_people_supported_PoP": {
+			      "Binding": {
+			        "ConceptualEntity": "Client Person"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "client_person": {
+			          "Target": {
+			            "Entity": "client_person"
+			          }
+			        },
+			        "arrangement.of_people_supported_PoP": {
+			          "Target": {
+			            "Entity": "arrangement.of_people_supported_PoP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "client_person"
+			            },
+			            "Object": {
+			              "Role": "arrangement.of_people_supported_PoP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "client_people_have__of_people_supported_PoP"
+			        }
+			      ]
+			    },
+			    "client_person_has_arrangement_of_people_supported_PP": {
+			      "Binding": {
+			        "ConceptualEntity": "Client Person"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "client_person": {
+			          "Target": {
+			            "Entity": "client_person"
+			          }
+			        },
+			        "arrangement.of_people_supported_PP": {
+			          "Target": {
+			            "Entity": "arrangement.of_people_supported_PP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "client_person"
+			            },
+			            "Object": {
+			              "Role": "arrangement.of_people_supported_PP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "client_people_have__of_people_supported_PP"
+			        }
+			      ]
+			    },
+			    "client_person_has_arrangement_of_people_supported_CP": {
+			      "Binding": {
+			        "ConceptualEntity": "Client Person"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "client_person": {
+			          "Target": {
+			            "Entity": "client_person"
+			          }
+			        },
+			        "arrangement.of_people_supported_CP": {
+			          "Target": {
+			            "Entity": "arrangement.of_people_supported_CP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "client_person"
+			            },
+			            "Object": {
+			              "Role": "arrangement.of_people_supported_CP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "client_people_have__of_people_supported_CP"
+			        }
+			      ]
+			    },
+			    "arrangement_has_of_families_supported_PoP": {
+			      "Binding": {
+			        "ConceptualEntity": "Arrangement"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "arrangement": {
+			          "Target": {
+			            "Entity": "arrangement"
+			          }
+			        },
+			        "arrangement.of_families_supported_PoP": {
+			          "Target": {
+			            "Entity": "arrangement.of_families_supported_PoP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "arrangement"
+			            },
+			            "Object": {
+			              "Role": "arrangement.of_families_supported_PoP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "arrangements_have__of_families_supported_PoP"
+			        }
+			      ]
+			    },
+			    "arrangement_has_of_families_supported_PP": {
+			      "Binding": {
+			        "ConceptualEntity": "Arrangement"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "arrangement": {
+			          "Target": {
+			            "Entity": "arrangement"
+			          }
+			        },
+			        "arrangement.of_families_supported_PP": {
+			          "Target": {
+			            "Entity": "arrangement.of_families_supported_PP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "arrangement"
+			            },
+			            "Object": {
+			              "Role": "arrangement.of_families_supported_PP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "arrangements_have__of_families_supported_PP"
+			        }
+			      ]
+			    },
+			    "arrangement_has_of_families_supported_CP": {
+			      "Binding": {
+			        "ConceptualEntity": "Arrangement"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "arrangement": {
+			          "Target": {
+			            "Entity": "arrangement"
+			          }
+			        },
+			        "arrangement.of_families_supported_CP": {
+			          "Target": {
+			            "Entity": "arrangement.of_families_supported_CP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "arrangement"
+			            },
+			            "Object": {
+			              "Role": "arrangement.of_families_supported_CP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "arrangements_have__of_families_supported_CP"
+			        }
+			      ]
+			    },
+			    "date_has_child_location_record_expanded_days_nights_of_care": {
+			      "Binding": {
+			        "ConceptualEntity": "Date"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "date": {
+			          "Target": {
+			            "Entity": "date"
+			          }
+			        },
+			        "child_location_record_expanded.days_nights_of_care": {
+			          "Target": {
+			            "Entity": "child_location_record_expanded.days_nights_of_care"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "date"
+			            },
+			            "Object": {
+			              "Role": "child_location_record_expanded.days_nights_of_care"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dates_have__days_nights_of_care"
+			        }
+			      ]
+			    },
+			    "child_location_record_expanded_has_days_nights_of_care": {
+			      "Binding": {
+			        "ConceptualEntity": "Child Location Record Expanded"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "child_location_record_expanded": {
+			          "Target": {
+			            "Entity": "child_location_record_expanded"
+			          }
+			        },
+			        "child_location_record_expanded.days_nights_of_care": {
+			          "Target": {
+			            "Entity": "child_location_record_expanded.days_nights_of_care"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "child_location_record_expanded"
+			            },
+			            "Object": {
+			              "Role": "child_location_record_expanded.days_nights_of_care"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "child_location_record_expanded_have__days_nights_of_care"
+			        }
+			      ]
+			    },
+			    "HELP_community_has_HTML_help__community_contribution": {
+			      "Binding": {
+			        "ConceptualEntity": "(HELP) Communities"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "HELP_community": {
+			          "Target": {
+			            "Entity": "HELP_community"
+			          }
+			        },
+			        "HELP_community.HTML_help__community_contribution": {
+			          "Target": {
+			            "Entity": "HELP_community.HTML_help__community_contribution"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "HELP_community"
+			            },
+			            "Object": {
+			              "Role": "HELP_community.HTML_help__community_contribution"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "HELP_communities_have_HTML_help__community_contribution"
+			        }
+			      ]
+			    },
+			    "HELP_community_has_HTML_help__community_avg__arrangement_duration": {
+			      "Binding": {
+			        "ConceptualEntity": "(HELP) Communities"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "HELP_community": {
+			          "Target": {
+			            "Entity": "HELP_community"
+			          }
+			        },
+			        "HELP_community.HTML_help__community_avg__arrangement_duration": {
+			          "Target": {
+			            "Entity": "HELP_community.HTML_help__community_avg__arrangement_duration"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "HELP_community"
+			            },
+			            "Object": {
+			              "Role": "HELP_community.HTML_help__community_avg__arrangement_duration"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "HELP_communities_have_HTML_help__community_avg__arrangement_duration"
+			        }
+			      ]
+			    },
+			    "HELP_community_has_HTML_help__community_nights_of_care": {
+			      "Binding": {
+			        "ConceptualEntity": "(HELP) Communities"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "HELP_community": {
+			          "Target": {
+			            "Entity": "HELP_community"
+			          }
+			        },
+			        "HELP_community.HTML_help__community_nights_of_care": {
+			          "Target": {
+			            "Entity": "HELP_community.HTML_help__community_nights_of_care"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "HELP_community"
+			            },
+			            "Object": {
+			              "Role": "HELP_community.HTML_help__community_nights_of_care"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "HELP_communities_have_HTML_help__community_nights_of_care"
+			        }
+			      ]
+			    },
+			    "HELP_community_has_HTML_help__community_days_of_care": {
+			      "Binding": {
+			        "ConceptualEntity": "(HELP) Communities"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "HELP_community": {
+			          "Target": {
+			            "Entity": "HELP_community"
+			          }
+			        },
+			        "HELP_community.HTML_help__community_days_of_care": {
+			          "Target": {
+			            "Entity": "HELP_community.HTML_help__community_days_of_care"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "HELP_community"
+			            },
+			            "Object": {
+			              "Role": "HELP_community.HTML_help__community_days_of_care"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "HELP_communities_have_HTML_help__community_days_of_care"
+			        }
+			      ]
+			    },
+			    "HELP_community_has_HTML_help__arrangements_supported": {
+			      "Binding": {
+			        "ConceptualEntity": "(HELP) Communities"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "HELP_community": {
+			          "Target": {
+			            "Entity": "HELP_community"
+			          }
+			        },
+			        "HELP_community.HTML_help__arrangements_supported": {
+			          "Target": {
+			            "Entity": "HELP_community.HTML_help__arrangements_supported"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "HELP_community"
+			            },
+			            "Object": {
+			              "Role": "HELP_community.HTML_help__arrangements_supported"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "HELP_communities_have_HTML_help__arrangements_supported"
+			        }
+			      ]
+			    },
+			    "HELP_community_has_HTML_help__communities_with_participation": {
+			      "Binding": {
+			        "ConceptualEntity": "(HELP) Communities"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "HELP_community": {
+			          "Target": {
+			            "Entity": "HELP_community"
+			          }
+			        },
+			        "HELP_community.HTML_help__communities_with_participation": {
+			          "Target": {
+			            "Entity": "HELP_community.HTML_help__communities_with_participation"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "HELP_community"
+			            },
+			            "Object": {
+			              "Role": "HELP_community.HTML_help__communities_with_participation"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "HELP_communities_have_HTML_help__communities_with_participation"
+			        }
+			      ]
+			    },
+			    "HELP_community_has_HTML_help__dynamic_popup__communities": {
+			      "Binding": {
+			        "ConceptualEntity": "(HELP) Communities"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "HELP_community": {
+			          "Target": {
+			            "Entity": "HELP_community"
+			          }
+			        },
+			        "HELP_community.HTML_help__dynamic_popup__communities": {
+			          "Target": {
+			            "Entity": "HELP_community.HTML_help__dynamic_popup__communities"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "HELP_community"
+			            },
+			            "Object": {
+			              "Role": "HELP_community.HTML_help__dynamic_popup__communities"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "HELP_communities_have_HTML_help__dynamic_popup__communities"
+			        }
+			      ]
+			    },
+			    "HELP_community_has_HTML_help__communities": {
+			      "Binding": {
+			        "ConceptualEntity": "(HELP) Communities"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "HELP_community": {
+			          "Target": {
+			            "Entity": "HELP_community"
+			          }
+			        },
+			        "HELP_community.HTML_help__communities": {
+			          "Target": {
+			            "Entity": "HELP_community.HTML_help__communities"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "HELP_community"
+			            },
+			            "Object": {
+			              "Role": "HELP_community.HTML_help__communities"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "HELP_communities_have_HTML_help__communities"
+			        }
+			      ]
+			    },
+			    "HELP_community_has_help_ID": {
+			      "Binding": {
+			        "ConceptualEntity": "(HELP) Communities"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "HELP_community": {
+			          "Target": {
+			            "Entity": "HELP_community"
+			          }
+			        },
+			        "HELP_community.help_ID": {
+			          "Target": {
+			            "Entity": "HELP_community.help_ID"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "HELP_community"
+			            },
+			            "Object": {
+			              "Role": "HELP_community.help_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "HELP_communities_have_help_ID"
+			        }
+			      ]
+			    },
+			    "child_location_record_has_family_name": {
+			      "Binding": {
+			        "ConceptualEntity": "Child Location Record"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "child_location_record": {
+			          "Target": {
+			            "Entity": "child_location_record"
+			          }
+			        },
+			        "child_location_record.family_name": {
+			          "Target": {
+			            "Entity": "child_location_record.family_name"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "child_location_record"
+			            },
+			            "Object": {
+			              "Role": "child_location_record.family_name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "child_location_records_have_family_names"
+			        }
+			      ]
+			    },
+			    "child_location_record_has_child_family_name": {
+			      "Binding": {
+			        "ConceptualEntity": "Child Location Record"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "child_location_record": {
+			          "Target": {
+			            "Entity": "child_location_record"
+			          }
+			        },
+			        "child_location_record.child_family_name": {
+			          "Target": {
+			            "Entity": "child_location_record.child_family_name"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "child_location_record"
+			            },
+			            "Object": {
+			              "Role": "child_location_record.child_family_name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "child_location_records_have_child_family_names"
+			        }
+			      ]
+			    },
+			    "child_location_record_has_child_person_name": {
+			      "Binding": {
+			        "ConceptualEntity": "Child Location Record"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "child_location_record": {
+			          "Target": {
+			            "Entity": "child_location_record"
+			          }
+			        },
+			        "child_location_record.child_person_name": {
+			          "Target": {
+			            "Entity": "child_location_record.child_person_name"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "child_location_record"
+			            },
+			            "Object": {
+			              "Role": "child_location_record.child_person_name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "child_location_records_have_child_person_names"
+			        }
+			      ]
+			    },
+			    "child_location_record_has_arrangement_type": {
+			      "Binding": {
+			        "ConceptualEntity": "Child Location Record"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "child_location_record": {
+			          "Target": {
+			            "Entity": "child_location_record"
+			          }
+			        },
+			        "child_location_record.arrangement_type": {
+			          "Target": {
+			            "Entity": "child_location_record.arrangement_type"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "child_location_record"
+			            },
+			            "Object": {
+			              "Role": "child_location_record.arrangement_type"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "child_location_records_have_arrangement_types"
+			        }
+			      ]
+			    },
+			    "referral_has_of_referrals_created_PP": {
+			      "Binding": {
+			        "ConceptualEntity": "Referrals"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "referral": {
+			          "Target": {
+			            "Entity": "referral"
+			          }
+			        },
+			        "referral.of_referrals_created_PP": {
+			          "Target": {
+			            "Entity": "referral.of_referrals_created_PP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "referral"
+			            },
+			            "Object": {
+			              "Role": "referral.of_referrals_created_PP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "referrals_have__of_referrals_created_PP"
+			        }
+			      ]
+			    },
+			    "referral_has_of_referrals_created_PoP": {
+			      "Binding": {
+			        "ConceptualEntity": "Referrals"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "referral": {
+			          "Target": {
+			            "Entity": "referral"
+			          }
+			        },
+			        "referral.of_referrals_created_PoP": {
+			          "Target": {
+			            "Entity": "referral.of_referrals_created_PoP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "referral"
+			            },
+			            "Object": {
+			              "Role": "referral.of_referrals_created_PoP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "referrals_have__of_referrals_created_PoP"
+			        }
+			      ]
+			    },
+			    "community_has_community_contribution_table_HTML": {
+			      "Binding": {
+			        "ConceptualEntity": "Community"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "community": {
+			          "Target": {
+			            "Entity": "community"
+			          }
+			        },
+			        "community.community_contribution_table_HTML": {
+			          "Target": {
+			            "Entity": "community.community_contribution_table_HTML"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "community"
+			            },
+			            "Object": {
+			              "Role": "community.community_contribution_table_HTML"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "communities_have_community_contribution_table_HTML"
+			        }
+			      ]
+			    },
+			    "arrangement_has_community_arrangements_supported_share_CP": {
+			      "Binding": {
+			        "ConceptualEntity": "Arrangement"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "arrangement": {
+			          "Target": {
+			            "Entity": "arrangement"
+			          }
+			        },
+			        "community.arrangements_supported_share_CP": {
+			          "Target": {
+			            "Entity": "community.arrangements_supported_share_CP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "arrangement"
+			            },
+			            "Object": {
+			              "Role": "community.arrangements_supported_share_CP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "arrangements_have_arrangements_supported_share_CP"
+			        }
+			      ]
+			    },
+			    "arrangement_has_community_avg__arrangement_duration_supported_CP": {
+			      "Binding": {
+			        "ConceptualEntity": "Arrangement"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "arrangement": {
+			          "Target": {
+			            "Entity": "arrangement"
+			          }
+			        },
+			        "community.avg__arrangement_duration_supported_CP": {
+			          "Target": {
+			            "Entity": "community.avg__arrangement_duration_supported_CP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "arrangement"
+			            },
+			            "Object": {
+			              "Role": "community.avg__arrangement_duration_supported_CP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "arrangements_have_avg__arrangement_duration_supported_CP"
+			        }
+			      ]
+			    },
+			    "date_has_community_of_nights_of_care_supported_CP": {
+			      "Binding": {
+			        "ConceptualEntity": "Date"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "date": {
+			          "Target": {
+			            "Entity": "date"
+			          }
+			        },
+			        "community.of_nights_of_care_supported_CP": {
+			          "Target": {
+			            "Entity": "community.of_nights_of_care_supported_CP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "date"
+			            },
+			            "Object": {
+			              "Role": "community.of_nights_of_care_supported_CP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dates_have__of_nights_of_care_supported_CP"
+			        }
+			      ]
+			    },
+			    "child_location_record_expanded_has_community_of_nights_of_care_supported_CP": {
+			      "Binding": {
+			        "ConceptualEntity": "Child Location Record Expanded"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "child_location_record_expanded": {
+			          "Target": {
+			            "Entity": "child_location_record_expanded"
+			          }
+			        },
+			        "community.of_nights_of_care_supported_CP": {
+			          "Target": {
+			            "Entity": "community.of_nights_of_care_supported_CP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "child_location_record_expanded"
+			            },
+			            "Object": {
+			              "Role": "community.of_nights_of_care_supported_CP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "child_location_record_expanded_have__of_nights_of_care_supported_CP"
+			        }
+			      ]
+			    },
+			    "date_has_community_of_days_of_care_supported_CP": {
+			      "Binding": {
+			        "ConceptualEntity": "Date"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "date": {
+			          "Target": {
+			            "Entity": "date"
+			          }
+			        },
+			        "community.of_days_of_care_supported_CP": {
+			          "Target": {
+			            "Entity": "community.of_days_of_care_supported_CP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "date"
+			            },
+			            "Object": {
+			              "Role": "community.of_days_of_care_supported_CP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dates_have__of_days_of_care_supported_CP"
+			        }
+			      ]
+			    },
+			    "child_location_record_expanded_has_community_of_days_of_care_supported_CP": {
+			      "Binding": {
+			        "ConceptualEntity": "Child Location Record Expanded"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "child_location_record_expanded": {
+			          "Target": {
+			            "Entity": "child_location_record_expanded"
+			          }
+			        },
+			        "community.of_days_of_care_supported_CP": {
+			          "Target": {
+			            "Entity": "community.of_days_of_care_supported_CP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "child_location_record_expanded"
+			            },
+			            "Object": {
+			              "Role": "community.of_days_of_care_supported_CP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "child_location_record_expanded_have__of_days_of_care_supported_CP"
+			        }
+			      ]
+			    },
+			    "arrangement_has_community_of_arrangements_supported_CP": {
+			      "Binding": {
+			        "ConceptualEntity": "Arrangement"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "arrangement": {
+			          "Target": {
+			            "Entity": "arrangement"
+			          }
+			        },
+			        "community.of_arrangements_supported_CP": {
+			          "Target": {
+			            "Entity": "community.of_arrangements_supported_CP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "arrangement"
+			            },
+			            "Object": {
+			              "Role": "community.of_arrangements_supported_CP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "arrangements_have__of_arrangements_supported_CP"
+			        }
+			      ]
+			    },
+			    "community_has_of_communities_with_participation_CP": {
+			      "Binding": {
+			        "ConceptualEntity": "Community"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "community": {
+			          "Target": {
+			            "Entity": "community"
+			          }
+			        },
+			        "community.of_communities_with_participation_CP": {
+			          "Target": {
+			            "Entity": "community.of_communities_with_participation_CP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "community"
+			            },
+			            "Object": {
+			              "Role": "community.of_communities_with_participation_CP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "communities_have__of_communities_with_participation_CP"
+			        }
+			      ]
+			    },
+			    "arrangement_has_community_of_communities_with_participation_CP": {
+			      "Binding": {
+			        "ConceptualEntity": "Arrangement"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "arrangement": {
+			          "Target": {
+			            "Entity": "arrangement"
+			          }
+			        },
+			        "community.of_communities_with_participation_CP": {
+			          "Target": {
+			            "Entity": "community.of_communities_with_participation_CP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "arrangement"
+			            },
+			            "Object": {
+			              "Role": "community.of_communities_with_participation_CP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "arrangements_have__of_communities_with_participation_CP"
+			        }
+			      ]
+			    },
 			    "community_member_family_has_of_family_members": {
 			      "Binding": {
 			        "ConceptualEntity": "Community Member Family"
@@ -42683,19 +45858,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "volunteer_person_role_requirements_have_requirement_names"
-			        },
-			        {
-			          "Name": {
-			            "Subject": {
-			              "Role": "volunteer_person_role_requirement"
-			            },
-			            "Name": {
-			              "Role": "volunteer_person_role_requirement.requirement_name"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "requirement_names_are_names_IDs_of_volunteer_person_role_requirements"
 			        }
 			      ]
 			    },
@@ -42993,19 +46155,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "volunteer_family_role_requirements_have_requirement_names"
-			        },
-			        {
-			          "Name": {
-			            "Subject": {
-			              "Role": "volunteer_family_role_requirement"
-			            },
-			            "Name": {
-			              "Role": "volunteer_family_role_requirement.requirement_name"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "requirement_names_are_names_IDs_of_volunteer_family_role_requirements"
 			        }
 			      ]
 			    },
@@ -45709,85 +48858,6 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "child_location_record_has_family_name": {
-			      "Binding": {
-			        "ConceptualEntity": "Child Location Record"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "child_location_record": {
-			          "Target": {
-			            "Entity": "child_location_record"
-			          }
-			        },
-			        "child_location_record.family_name": {
-			          "Target": {
-			            "Entity": "child_location_record.family_name"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "child_location_record"
-			            },
-			            "Object": {
-			              "Role": "child_location_record.family_name"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "child_location_records_have_family_names"
-			        },
-			        {
-			          "Name": {
-			            "Subject": {
-			              "Role": "child_location_record"
-			            },
-			            "Name": {
-			              "Role": "child_location_record.family_name"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "family_names_are_names_IDs_of_child_location_records"
-			        }
-			      ]
-			    },
-			    "child_location_record_has_arrangement_type": {
-			      "Binding": {
-			        "ConceptualEntity": "Child Location Record"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "child_location_record": {
-			          "Target": {
-			            "Entity": "child_location_record"
-			          }
-			        },
-			        "child_location_record.arrangement_type": {
-			          "Target": {
-			            "Entity": "child_location_record.arrangement_type"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "child_location_record"
-			            },
-			            "Object": {
-			              "Role": "child_location_record.arrangement_type"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "child_location_records_have_arrangement_types"
-			        }
-			      ]
-			    },
 			    "child_location_record_expanded_has_location_id": {
 			      "Binding": {
 			        "ConceptualEntity": "Child Location Record Expanded"
@@ -45818,72 +48888,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "child_location_record_expanded_have_location_ids"
-			        }
-			      ]
-			    },
-			    "child_location_record_has_child_family_name": {
-			      "Binding": {
-			        "ConceptualEntity": "Child Location Record"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "child_location_record": {
-			          "Target": {
-			            "Entity": "child_location_record"
-			          }
-			        },
-			        "child_location_record.child_family_name": {
-			          "Target": {
-			            "Entity": "child_location_record.child_family_name"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "child_location_record"
-			            },
-			            "Object": {
-			              "Role": "child_location_record.child_family_name"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "child_location_records_have_child_family_names"
-			        }
-			      ]
-			    },
-			    "child_location_record_has_child_person_name": {
-			      "Binding": {
-			        "ConceptualEntity": "Child Location Record"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "child_location_record": {
-			          "Target": {
-			            "Entity": "child_location_record"
-			          }
-			        },
-			        "child_location_record.child_person_name": {
-			          "Target": {
-			            "Entity": "child_location_record.child_person_name"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "child_location_record"
-			            },
-			            "Object": {
-			              "Role": "child_location_record.child_person_name"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "child_location_records_have_child_person_names"
 			        }
 			      ]
 			    },
@@ -46976,7 +49980,7 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "HELP_arrangement_has_HTML_help__people_served": {
+			    "HELP_arrangement_has_HTML_help__people_supported_directly": {
 			      "Binding": {
 			        "ConceptualEntity": "(HELP) Arrangements"
 			      },
@@ -46987,9 +49991,9 @@ cultureInfo en-US
 			            "Entity": "HELP_arrangement"
 			          }
 			        },
-			        "HELP_arrangement.HTML_help__people_served": {
+			        "HELP_arrangement.HTML_help__people_supported_directly": {
 			          "Target": {
-			            "Entity": "HELP_arrangement.HTML_help__people_served"
+			            "Entity": "HELP_arrangement.HTML_help__people_supported_directly"
 			          }
 			        }
 			      },
@@ -47000,16 +50004,16 @@ cultureInfo en-US
 			              "Role": "HELP_arrangement"
 			            },
 			            "Object": {
-			              "Role": "HELP_arrangement.HTML_help__people_served"
+			              "Role": "HELP_arrangement.HTML_help__people_supported_directly"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "HELP_arrangements_have_HTML_help__people_served"
+			          "ID": "HELP_arrangements_have_HTML_help__people_supported_directly"
 			        }
 			      ]
 			    },
-			    "HELP_arrangement_has_HTML_help__families_served": {
+			    "HELP_arrangement_has_HTML_help__families_reached": {
 			      "Binding": {
 			        "ConceptualEntity": "(HELP) Arrangements"
 			      },
@@ -47020,9 +50024,9 @@ cultureInfo en-US
 			            "Entity": "HELP_arrangement"
 			          }
 			        },
-			        "HELP_arrangement.HTML_help__families_served": {
+			        "HELP_arrangement.HTML_help__families_reached": {
 			          "Target": {
-			            "Entity": "HELP_arrangement.HTML_help__families_served"
+			            "Entity": "HELP_arrangement.HTML_help__families_reached"
 			          }
 			        }
 			      },
@@ -47033,12 +50037,12 @@ cultureInfo en-US
 			              "Role": "HELP_arrangement"
 			            },
 			            "Object": {
-			              "Role": "HELP_arrangement.HTML_help__families_served"
+			              "Role": "HELP_arrangement.HTML_help__families_reached"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "HELP_arrangements_have_HTML_help__families_served"
+			          "ID": "HELP_arrangements_have_HTML_help__families_reached"
 			        }
 			      ]
 			    },
@@ -49594,6 +52598,26 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "cases_have__of_cases_closed_CP"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "case"
+			            },
+			            "Adjectives": [
+			              {
+			                "Closed": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "case.of_cases_closed_CP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "of_cases_closed_CP_indicates_how_Closed_cases_are"
 			        }
 			      ]
 			    },
@@ -51633,19 +54657,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "roles_have_role_names"
-			        },
-			        {
-			          "Name": {
-			            "Subject": {
-			              "Role": "role"
-			            },
-			            "Name": {
-			              "Role": "role.role_name"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "role_names_are_names_IDs_of_roles"
 			        }
 			      ]
 			    },
@@ -51844,19 +54855,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "close_reasons_have_close_reasons"
-			        },
-			        {
-			          "Name": {
-			            "Subject": {
-			              "Role": "close_reason"
-			            },
-			            "Name": {
-			              "Role": "close_reason.close_reason"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "close_reasons_are_names_IDs_of_close_reasons"
 			        }
 			      ]
 			    },
@@ -52726,19 +55724,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "client_people_have_family_names"
-			        },
-			        {
-			          "Name": {
-			            "Subject": {
-			              "Role": "client_person"
-			            },
-			            "Name": {
-			              "Role": "client_person.family_name"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "family_names_are_names_IDs_of_client_people"
 			        }
 			      ]
 			    },
@@ -52950,19 +55935,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "client_people_have_last_names"
-			        },
-			        {
-			          "Name": {
-			            "Subject": {
-			              "Role": "client_person"
-			            },
-			            "Name": {
-			              "Role": "client_person.last_name"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "last_names_are_names_IDs_of_client_people"
 			        }
 			      ]
 			    },
@@ -52996,19 +55968,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "client_people_have_first_names"
-			        },
-			        {
-			          "Name": {
-			            "Subject": {
-			              "Role": "client_person"
-			            },
-			            "Name": {
-			              "Role": "client_person.first_name"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "first_names_are_names_IDs_of_client_people"
 			        }
 			      ]
 			    },
@@ -57040,19 +59999,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "volunteer_people_have_family_names"
-			        },
-			        {
-			          "Name": {
-			            "Subject": {
-			              "Role": "volunteer_person"
-			            },
-			            "Name": {
-			              "Role": "volunteer_person.family_name"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "family_names_are_names_IDs_of_volunteer_people"
 			        }
 			      ]
 			    },
@@ -57264,19 +60210,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "volunteer_people_have_last_names"
-			        },
-			        {
-			          "Name": {
-			            "Subject": {
-			              "Role": "volunteer_person"
-			            },
-			            "Name": {
-			              "Role": "volunteer_person.last_name"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "last_names_are_names_IDs_of_volunteer_people"
 			        }
 			      ]
 			    },
@@ -57310,19 +60243,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "volunteer_people_have_first_names"
-			        },
-			        {
-			          "Name": {
-			            "Subject": {
-			              "Role": "volunteer_person"
-			            },
-			            "Name": {
-			              "Role": "volunteer_person.first_name"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "first_names_are_names_IDs_of_volunteer_people"
 			        }
 			      ]
 			    },
@@ -61217,7 +64137,7 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "arrangement_has_community_of_communities_with_participation_CP": {
+			    "arrangement_has_of_people_served_label": {
 			      "Binding": {
 			        "ConceptualEntity": "Arrangement"
 			      },
@@ -61228,9 +64148,9 @@ cultureInfo en-US
 			            "Entity": "arrangement"
 			          }
 			        },
-			        "community.of_communities_with_participation_CP": {
+			        "arrangement.of_people_served_label": {
 			          "Target": {
-			            "Entity": "community.of_communities_with_participation_CP"
+			            "Entity": "arrangement.of_people_served_label"
 			          }
 			        }
 			      },
@@ -61241,29 +64161,29 @@ cultureInfo en-US
 			              "Role": "arrangement"
 			            },
 			            "Object": {
-			              "Role": "community.of_communities_with_participation_CP"
+			              "Role": "arrangement.of_people_served_label"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "arrangements_have__of_communities_with_participation_CP"
+			          "ID": "arrangements_have__of_people_served_label"
 			        }
 			      ]
 			    },
-			    "community_has_of_communities_with_participation_CP": {
+			    "HELP_arrangement_has_HTML_help__total_people_supported": {
 			      "Binding": {
-			        "ConceptualEntity": "Community"
+			        "ConceptualEntity": "(HELP) Arrangements"
 			      },
 			      "State": "Generated",
 			      "Roles": {
-			        "community": {
+			        "HELP_arrangement": {
 			          "Target": {
-			            "Entity": "community"
+			            "Entity": "HELP_arrangement"
 			          }
 			        },
-			        "community.of_communities_with_participation_CP": {
+			        "HELP_arrangement.HTML_help__total_people_supported": {
 			          "Target": {
-			            "Entity": "community.of_communities_with_participation_CP"
+			            "Entity": "HELP_arrangement.HTML_help__total_people_supported"
 			          }
 			        }
 			      },
@@ -61271,345 +64191,15 @@ cultureInfo en-US
 			        {
 			          "Attribute": {
 			            "Subject": {
-			              "Role": "community"
+			              "Role": "HELP_arrangement"
 			            },
 			            "Object": {
-			              "Role": "community.of_communities_with_participation_CP"
+			              "Role": "HELP_arrangement.HTML_help__total_people_supported"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "communities_have__of_communities_with_participation_CP"
-			        }
-			      ]
-			    },
-			    "arrangement_has_community_of_arrangements_supported_CP": {
-			      "Binding": {
-			        "ConceptualEntity": "Arrangement"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "arrangement": {
-			          "Target": {
-			            "Entity": "arrangement"
-			          }
-			        },
-			        "community.of_arrangements_supported_CP": {
-			          "Target": {
-			            "Entity": "community.of_arrangements_supported_CP"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "arrangement"
-			            },
-			            "Object": {
-			              "Role": "community.of_arrangements_supported_CP"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "arrangements_have__of_arrangements_supported_CP"
-			        }
-			      ]
-			    },
-			    "child_location_record_expanded_has_community_of_days_of_care_supported_CP": {
-			      "Binding": {
-			        "ConceptualEntity": "Child Location Record Expanded"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "child_location_record_expanded": {
-			          "Target": {
-			            "Entity": "child_location_record_expanded"
-			          }
-			        },
-			        "community.of_days_of_care_supported_CP": {
-			          "Target": {
-			            "Entity": "community.of_days_of_care_supported_CP"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "child_location_record_expanded"
-			            },
-			            "Object": {
-			              "Role": "community.of_days_of_care_supported_CP"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "child_location_record_expanded_have__of_days_of_care_supported_CP"
-			        }
-			      ]
-			    },
-			    "date_has_community_of_days_of_care_supported_CP": {
-			      "Binding": {
-			        "ConceptualEntity": "Date"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "date": {
-			          "Target": {
-			            "Entity": "date"
-			          }
-			        },
-			        "community.of_days_of_care_supported_CP": {
-			          "Target": {
-			            "Entity": "community.of_days_of_care_supported_CP"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "date"
-			            },
-			            "Object": {
-			              "Role": "community.of_days_of_care_supported_CP"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dates_have__of_days_of_care_supported_CP"
-			        }
-			      ]
-			    },
-			    "child_location_record_expanded_has_community_of_nights_of_care_supported_CP": {
-			      "Binding": {
-			        "ConceptualEntity": "Child Location Record Expanded"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "child_location_record_expanded": {
-			          "Target": {
-			            "Entity": "child_location_record_expanded"
-			          }
-			        },
-			        "community.of_nights_of_care_supported_CP": {
-			          "Target": {
-			            "Entity": "community.of_nights_of_care_supported_CP"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "child_location_record_expanded"
-			            },
-			            "Object": {
-			              "Role": "community.of_nights_of_care_supported_CP"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "child_location_record_expanded_have__of_nights_of_care_supported_CP"
-			        }
-			      ]
-			    },
-			    "date_has_community_of_nights_of_care_supported_CP": {
-			      "Binding": {
-			        "ConceptualEntity": "Date"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "date": {
-			          "Target": {
-			            "Entity": "date"
-			          }
-			        },
-			        "community.of_nights_of_care_supported_CP": {
-			          "Target": {
-			            "Entity": "community.of_nights_of_care_supported_CP"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "date"
-			            },
-			            "Object": {
-			              "Role": "community.of_nights_of_care_supported_CP"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dates_have__of_nights_of_care_supported_CP"
-			        }
-			      ]
-			    },
-			    "arrangement_has_community_avg__arrangement_duration_supported_CP": {
-			      "Binding": {
-			        "ConceptualEntity": "Arrangement"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "arrangement": {
-			          "Target": {
-			            "Entity": "arrangement"
-			          }
-			        },
-			        "community.avg__arrangement_duration_supported_CP": {
-			          "Target": {
-			            "Entity": "community.avg__arrangement_duration_supported_CP"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "arrangement"
-			            },
-			            "Object": {
-			              "Role": "community.avg__arrangement_duration_supported_CP"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "arrangements_have_avg__arrangement_duration_supported_CP"
-			        }
-			      ]
-			    },
-			    "arrangement_has_community_arrangements_supported_share_CP": {
-			      "Binding": {
-			        "ConceptualEntity": "Arrangement"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "arrangement": {
-			          "Target": {
-			            "Entity": "arrangement"
-			          }
-			        },
-			        "community.arrangements_supported_share_CP": {
-			          "Target": {
-			            "Entity": "community.arrangements_supported_share_CP"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "arrangement"
-			            },
-			            "Object": {
-			              "Role": "community.arrangements_supported_share_CP"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "arrangements_have_arrangements_supported_share_CP"
-			        }
-			      ]
-			    },
-			    "community_has_community_contribution_table_HTML": {
-			      "Binding": {
-			        "ConceptualEntity": "Community"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "community": {
-			          "Target": {
-			            "Entity": "community"
-			          }
-			        },
-			        "community.community_contribution_table_HTML": {
-			          "Target": {
-			            "Entity": "community.community_contribution_table_HTML"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "community"
-			            },
-			            "Object": {
-			              "Role": "community.community_contribution_table_HTML"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "communities_have_community_contribution_table_HTML"
-			        }
-			      ]
-			    },
-			    "referral_has_of_referrals_created_PoP": {
-			      "Binding": {
-			        "ConceptualEntity": "Referrals"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "referral": {
-			          "Target": {
-			            "Entity": "referral"
-			          }
-			        },
-			        "referral.of_referrals_created_PoP": {
-			          "Target": {
-			            "Entity": "referral.of_referrals_created_PoP"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "referral"
-			            },
-			            "Object": {
-			              "Role": "referral.of_referrals_created_PoP"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "referrals_have__of_referrals_created_PoP"
-			        }
-			      ]
-			    },
-			    "referral_has_of_referrals_created_PP": {
-			      "Binding": {
-			        "ConceptualEntity": "Referrals"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "referral": {
-			          "Target": {
-			            "Entity": "referral"
-			          }
-			        },
-			        "referral.of_referrals_created_PP": {
-			          "Target": {
-			            "Entity": "referral.of_referrals_created_PP"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "referral"
-			            },
-			            "Object": {
-			              "Role": "referral.of_referrals_created_PP"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "referrals_have__of_referrals_created_PP"
+			          "ID": "HELP_arrangements_have_HTML_help__total_people_supported"
 			        }
 			      ]
 			    },

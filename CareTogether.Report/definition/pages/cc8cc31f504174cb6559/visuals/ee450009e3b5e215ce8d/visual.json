@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "ee450009e3b5e215ce8d",
   "position": {
-    "x": 0,
+    "x": 10.769230769230768,
     "y": 50,
     "z": 5000,
-    "height": 148.33333333333334,
-    "width": 1670,
+    "height": 149.23076923076923,
+    "width": 930,
     "tabOrder": 5000
   },
   "visual": {
@@ -44,36 +44,6 @@
               "queryRef": "Arrangement.# of Arrangements Started CP",
               "nativeQueryRef": "Started",
               "displayName": "Started"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Arrangement"
-                    }
-                  },
-                  "Property": "# of Families Served CP"
-                }
-              },
-              "queryRef": "Arrangement.# of Families Served CP",
-              "nativeQueryRef": "Families Served",
-              "displayName": "Families Served"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Arrangement"
-                    }
-                  },
-                  "Property": "# of People Served CP"
-                }
-              },
-              "queryRef": "Arrangement.# of People Served CP",
-              "nativeQueryRef": "People Served",
-              "displayName": "People Served"
             },
             {
               "field": {
@@ -173,6 +143,34 @@
           },
           "selector": {
             "id": "default"
+          }
+        },
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'aboveValue'"
+                }
+              }
+            },
+            "textWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Arrangement.Avg. Time to Start CP"
           }
         }
       ],
@@ -336,6 +334,13 @@
               "expr": {
                 "Literal": {
                   "Value": "true"
+                }
+              }
+            },
+            "rightOuterMargin": {
+              "expr": {
+                "Literal": {
+                  "Value": "20L"
                 }
               }
             }
@@ -689,62 +694,6 @@
                       "Entity": "Arrangement"
                     }
                   },
-                  "Property": "# of People Served PoP"
-                }
-              }
-            }
-          },
-          "selector": {
-            "data": [
-              {
-                "dataViewWildcard": {
-                  "matchingOption": 0
-                }
-              }
-            ],
-            "metadata": "Arrangement.# of People Served CP",
-            "id": "field-8f006879-1e85-5504-c4dc-069444849135",
-            "order": 0
-          }
-        },
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Date"
-                    }
-                  },
-                  "Property": "PoP Comparison Timeframe"
-                }
-              }
-            }
-          },
-          "selector": {
-            "data": [
-              {
-                "dataViewWildcard": {
-                  "matchingOption": 0
-                }
-              }
-            ],
-            "metadata": "Arrangement.# of People Served CP",
-            "id": "field-48339584-bbd0-657b-8640-606c1d266b13",
-            "order": 1
-          }
-        },
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Arrangement"
-                    }
-                  },
                   "Property": "Avg. Time to Start PoP"
                 }
               }
@@ -801,80 +750,9 @@
                 }
               }
             ],
-            "metadata": "Arrangement.# of People Served CP",
-            "id": "field-d58cb21f-c7e9-50f5-22f3-0e408e7fc288",
-            "order": 2
-          }
-        },
-        {
-          "properties": {},
-          "selector": {
-            "data": [
-              {
-                "dataViewWildcard": {
-                  "matchingOption": 0
-                }
-              }
-            ],
             "metadata": "Arrangement.Avg. Time to Start CP",
             "id": "field-9b8e6bb2-4732-0a37-a68d-8d167fa834ef",
             "order": 2
-          }
-        },
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Arrangement"
-                    }
-                  },
-                  "Property": "# of Families Served PoP"
-                }
-              }
-            }
-          },
-          "selector": {
-            "data": [
-              {
-                "dataViewWildcard": {
-                  "matchingOption": 0
-                }
-              }
-            ],
-            "metadata": "Arrangement.# of Families Served CP",
-            "id": "field-b62f3026-5bbf-74eb-d8c0-8aae407a2454",
-            "order": 0
-          }
-        },
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Date"
-                    }
-                  },
-                  "Property": "PoP Comparison Timeframe"
-                }
-              }
-            }
-          },
-          "selector": {
-            "data": [
-              {
-                "dataViewWildcard": {
-                  "matchingOption": 0
-                }
-              }
-            ],
-            "metadata": "Arrangement.# of Families Served CP",
-            "id": "field-04b5c065-62f4-5d53-1f24-fb801ec4ac56",
-            "order": 1
           }
         },
         {
@@ -1341,6 +1219,13 @@
                   }
                 }
               }
+            },
+            "textWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
             }
           },
           "selector": {
@@ -1438,101 +1323,6 @@
         },
         {
           "properties": {
-            "titleFontFamily": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Arial'"
-                }
-              }
-            },
-            "titleFontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "12D"
-                }
-              }
-            },
-            "titleContentType": {
-              "expr": {
-                "Literal": {
-                  "Value": "'custom'"
-                }
-              }
-            },
-            "titleText": {
-              "expr": {
-                "Literal": {
-                  "Value": "'vs. previous period:'"
-                }
-              }
-            },
-            "titleFontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#050524'"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Arrangement.# of People Served CP",
-            "id": "field-8f006879-1e85-5504-c4dc-069444849135"
-          }
-        },
-        {
-          "properties": {
-            "titleFontFamily": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Arial'"
-                }
-              }
-            },
-            "titleFontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "9D"
-                }
-              }
-            },
-            "titleFontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 1,
-                      "Percent": 0.6
-                    }
-                  }
-                }
-              }
-            },
-            "titleContentType": {
-              "expr": {
-                "Literal": {
-                  "Value": "'custom'"
-                }
-              }
-            },
-            "titleText": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Prior period:'"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Arrangement.# of People Served CP",
-            "id": "field-48339584-bbd0-657b-8640-606c1d266b13"
-          }
-        },
-        {
-          "properties": {
             "titleContentType": {
               "expr": {
                 "Literal": {
@@ -1610,94 +1400,6 @@
           "selector": {
             "metadata": "Arrangement.Avg. Time to Start CP",
             "id": "field-c245fe3f-a83a-159e-8b15-8df24a58063c"
-          }
-        },
-        {
-          "properties": {
-            "titleContentType": {
-              "expr": {
-                "Literal": {
-                  "Value": "'custom'"
-                }
-              }
-            },
-            "titleText": {
-              "expr": {
-                "Literal": {
-                  "Value": "'vs. previous period:'"
-                }
-              }
-            },
-            "titleFontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "12D"
-                }
-              }
-            },
-            "titleFontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#050524'"
-                    }
-                  }
-                }
-              }
-            },
-            "titleBold": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Arrangement.# of Families Served CP",
-            "id": "field-b62f3026-5bbf-74eb-d8c0-8aae407a2454"
-          }
-        },
-        {
-          "properties": {
-            "titleFontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "9D"
-                }
-              }
-            },
-            "titleContentType": {
-              "expr": {
-                "Literal": {
-                  "Value": "'custom'"
-                }
-              }
-            },
-            "titleText": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Prior Period:'"
-                }
-              }
-            },
-            "titleFontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 1,
-                      "Percent": 0.6
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Arrangement.# of Families Served CP",
-            "id": "field-04b5c065-62f4-5d53-1f24-fb801ec4ac56"
           }
         },
         {
@@ -2562,144 +2264,6 @@
             }
           },
           "selector": {
-            "metadata": "Arrangement.# of People Served CP",
-            "id": "field-8f006879-1e85-5504-c4dc-069444849135"
-          }
-        },
-        {
-          "properties": {
-            "valueFontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Conditional": {
-                      "Cases": [
-                        {
-                          "Condition": {
-                            "Contains": {
-                              "Left": {
-                                "Measure": {
-                                  "Expression": {
-                                    "SourceRef": {
-                                      "Entity": "Arrangement"
-                                    }
-                                  },
-                                  "Property": "# of People Served PoP"
-                                }
-                              },
-                              "Right": {
-                                "Literal": {
-                                  "Value": "'▼'"
-                                }
-                              }
-                            },
-                            "Annotations": {
-                              "PowerBI.SQExprEvaluationKind": 1,
-                              "PowerBI.SQExprTextOperatorOption": 6
-                            }
-                          },
-                          "Value": {
-                            "Literal": {
-                              "Value": "'#DC2626'"
-                            }
-                          }
-                        },
-                        {
-                          "Condition": {
-                            "Contains": {
-                              "Left": {
-                                "Measure": {
-                                  "Expression": {
-                                    "SourceRef": {
-                                      "Entity": "Arrangement"
-                                    }
-                                  },
-                                  "Property": "# of People Served PoP"
-                                }
-                              },
-                              "Right": {
-                                "Literal": {
-                                  "Value": "'▲'"
-                                }
-                              }
-                            },
-                            "Annotations": {
-                              "PowerBI.SQExprEvaluationKind": 1,
-                              "PowerBI.SQExprTextOperatorOption": 6
-                            }
-                          },
-                          "Value": {
-                            "Literal": {
-                              "Value": "'#16A34A'"
-                            }
-                          }
-                        }
-                      ]
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "data": [
-              {
-                "dataViewWildcard": {
-                  "matchingOption": 0
-                }
-              }
-            ],
-            "metadata": "Arrangement.# of People Served CP",
-            "id": "field-8f006879-1e85-5504-c4dc-069444849135"
-          }
-        },
-        {
-          "properties": {
-            "valueFontFamily": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Arial'"
-                }
-              }
-            },
-            "valueFontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "9D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Arrangement.# of People Served CP",
-            "id": "field-48339584-bbd0-657b-8640-606c1d266b13"
-          }
-        },
-        {
-          "properties": {
-            "valueFontFamily": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Arial'"
-                }
-              }
-            },
-            "valueFontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "12D"
-                }
-              }
-            },
-            "valueBold": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            }
-          },
-          "selector": {
             "metadata": "Arrangement.Avg. Time to Start CP",
             "id": "field-32310aa1-56f1-3fe6-4fcc-de14d0e1e3a9"
           }
@@ -2811,144 +2375,6 @@
           "selector": {
             "metadata": "Arrangement.Avg. Time to Start CP",
             "id": "field-c245fe3f-a83a-159e-8b15-8df24a58063c"
-          }
-        },
-        {
-          "properties": {
-            "valueFontFamily": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Arial'"
-                }
-              }
-            },
-            "valueFontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "12D"
-                }
-              }
-            },
-            "valueBold": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Arrangement.# of Families Served CP",
-            "id": "field-b62f3026-5bbf-74eb-d8c0-8aae407a2454"
-          }
-        },
-        {
-          "properties": {
-            "valueFontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Conditional": {
-                      "Cases": [
-                        {
-                          "Condition": {
-                            "Contains": {
-                              "Left": {
-                                "Measure": {
-                                  "Expression": {
-                                    "SourceRef": {
-                                      "Entity": "Arrangement"
-                                    }
-                                  },
-                                  "Property": "# of Families Served PoP"
-                                }
-                              },
-                              "Right": {
-                                "Literal": {
-                                  "Value": "'▼'"
-                                }
-                              }
-                            },
-                            "Annotations": {
-                              "PowerBI.SQExprEvaluationKind": 1,
-                              "PowerBI.SQExprTextOperatorOption": 6
-                            }
-                          },
-                          "Value": {
-                            "Literal": {
-                              "Value": "'#DC2626'"
-                            }
-                          }
-                        },
-                        {
-                          "Condition": {
-                            "Contains": {
-                              "Left": {
-                                "Measure": {
-                                  "Expression": {
-                                    "SourceRef": {
-                                      "Entity": "Arrangement"
-                                    }
-                                  },
-                                  "Property": "# of Families Served PoP"
-                                }
-                              },
-                              "Right": {
-                                "Literal": {
-                                  "Value": "'▲'"
-                                }
-                              }
-                            },
-                            "Annotations": {
-                              "PowerBI.SQExprEvaluationKind": 1,
-                              "PowerBI.SQExprTextOperatorOption": 6
-                            }
-                          },
-                          "Value": {
-                            "Literal": {
-                              "Value": "'#16A34A'"
-                            }
-                          }
-                        }
-                      ]
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "data": [
-              {
-                "dataViewWildcard": {
-                  "matchingOption": 0
-                }
-              }
-            ],
-            "metadata": "Arrangement.# of Families Served CP",
-            "id": "field-b62f3026-5bbf-74eb-d8c0-8aae407a2454"
-          }
-        },
-        {
-          "properties": {
-            "valueFontFamily": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Arial'"
-                }
-              }
-            },
-            "valueFontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "9D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Arrangement.# of Families Served CP",
-            "id": "field-04b5c065-62f4-5d53-1f24-fb801ec4ac56"
           }
         },
         {
@@ -3393,5 +2819,65 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "c21b5107ba0315066465",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Arrangement"
+              }
+            },
+            "Property": "# of Arrangements Requested CP"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "08940ff4fad5e76078fe",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Arrangement"
+              }
+            },
+            "Property": "# of Arrangements Started CP"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "570a591280f30190a38c",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Arrangement"
+              }
+            },
+            "Property": "Avg. Time to Start CP"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "6ae3bf03b06ea68e1045",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Arrangement"
+              }
+            },
+            "Property": "Avg. Duration CP"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

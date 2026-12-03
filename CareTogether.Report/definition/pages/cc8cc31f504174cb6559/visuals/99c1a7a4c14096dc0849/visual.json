@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "99c1a7a4c14096dc0849",
   "position": {
     "x": 0,
     "y": 0,
     "z": 3000,
-    "height": 49.999999999999993,
-    "width": 1669.9999999999998,
+    "height": 50,
+    "width": 940.76923076923072,
     "tabOrder": 3000
   },
   "visual": {
@@ -201,7 +201,7 @@
             "right": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
+                  "Value": "0D"
                 }
               }
             },

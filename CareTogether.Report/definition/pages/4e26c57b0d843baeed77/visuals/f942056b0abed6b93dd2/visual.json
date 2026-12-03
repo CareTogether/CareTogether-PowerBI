@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "f942056b0abed6b93dd2",
   "position": {
     "x": 115,
     "y": 85,
-    "z": 10001,
+    "z": 11000,
     "height": 35,
     "width": 55.831385768596995,
-    "tabOrder": 10001
+    "tabOrder": 11000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -169,20 +169,6 @@
   },
   "filterConfig": {
     "filters": [
-      {
-        "name": "c96bddf8ca224906c8b0",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "(HELP) Cases & Referrals"
-              }
-            },
-            "Property": "Info Button"
-          }
-        },
-        "type": "Advanced"
-      },
       {
         "name": "e3002980219e3caaa7b0",
         "field": {
