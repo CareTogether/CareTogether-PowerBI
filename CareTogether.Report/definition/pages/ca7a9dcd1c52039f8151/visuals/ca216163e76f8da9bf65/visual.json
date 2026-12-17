@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "ca216163e76f8da9bf65",
   "position": {
     "x": 9.61119252120525,
@@ -775,6 +775,104 @@
         "howCreated": "User",
         "isHiddenInViewMode": true,
         "isLockedInViewMode": true
+      },
+      {
+        "name": "3d78334a4f32b661a74b",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Referrals"
+              }
+            },
+            "Property": "Client Family Name"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "f5712223e528cb9fd5e2",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Referrals"
+              }
+            },
+            "Property": "title"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "f994236582652aba5646",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Referrals"
+              }
+            },
+            "Property": "status"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "a5ff706cb973b169cbd7",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Referrals"
+              }
+            },
+            "Property": "created_utc"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "8e6d4ba11a08e41004fc",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Referrals"
+              }
+            },
+            "Property": "accepted_utc"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "da45f80bf69dc813ca05",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Referrals"
+              }
+            },
+            "Property": "closed_utc"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "5fafd99190bbb2ccf453",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Referrals"
+              }
+            },
+            "Property": "Referral Volunteer Role Assignment"
+          }
+        },
+        "type": "Categorical"
       }
     ]
   }

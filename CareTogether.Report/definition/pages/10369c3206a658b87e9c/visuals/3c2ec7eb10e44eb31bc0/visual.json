@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "3c2ec7eb10e44eb31bc0",
   "position": {
     "x": 0,
@@ -2465,5 +2465,51 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "b3293f9ad64668ef890a",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Volunteer Family Role Approval"
+              }
+            },
+            "Property": "# of Family Applications CP"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "ce4a604a8589e7552365",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Volunteer Family Role Approval"
+              }
+            },
+            "Property": "# of Family Approvals CP"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "801cfcec54862250f052",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Volunteer Family Role Approval"
+              }
+            },
+            "Property": "# of Family Onboardings CP"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

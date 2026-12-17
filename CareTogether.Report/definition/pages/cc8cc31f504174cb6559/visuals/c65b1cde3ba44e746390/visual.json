@@ -23,7 +23,7 @@
                       "Entity": "Arrangement"
                     }
                   },
-                  "Property": "# of Families Served CP"
+                  "Property": "# of Families Reached CP"
                 }
               },
               "queryRef": "Arrangement.# of Families Served CP",
@@ -806,7 +806,7 @@
                       "Entity": "Arrangement"
                     }
                   },
-                  "Property": "# of Families Served PoP"
+                  "Property": "# of Families Reached PoP"
                 }
               }
             }
@@ -933,7 +933,7 @@
                       "Entity": "Arrangement"
                     }
                   },
-                  "Property": "# of People Served Label"
+                  "Property": "# of People Supported Label"
                 }
               }
             }
@@ -2998,7 +2998,7 @@
                                       "Entity": "Arrangement"
                                     }
                                   },
-                                  "Property": "# of Families Served PoP"
+                                  "Property": "# of Families Reached PoP"
                                 }
                               },
                               "Right": {
@@ -3028,7 +3028,7 @@
                                       "Entity": "Arrangement"
                                     }
                                   },
-                                  "Property": "# of Families Served PoP"
+                                  "Property": "# of Families Reached PoP"
                                 }
                               },
                               "Right": {
@@ -3589,7 +3589,7 @@
                 "Entity": "Arrangement"
               }
             },
-            "Property": "# of Families Served CP"
+            "Property": "# of Families Reached CP"
           }
         },
         "type": "Advanced"

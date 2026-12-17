@@ -19278,16 +19278,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Opened Cases": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "Opened": {
 			            "State": "Suggested",
 			            "Source": {
@@ -23618,72 +23608,6 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "arrangement.of_people_served_CP": {
-			      "Definition": {
-			        "Binding": {
-			          "ConceptualEntity": "Arrangement",
-			          "ConceptualProperty": "# of People Served CP"
-			        }
-			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "# of people served CP": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "no of person served cp": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.757
-			          }
-			        },
-			        {
-			          "num of person served cp": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.757
-			          }
-			        },
-			        {
-			          "number of person served cp": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.757
-			          }
-			        },
-			        {
-			          "People Served": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
-			          "People Served Directly": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
-			    },
 			    "arrangement.of_people_served_PP": {
 			      "Definition": {
 			        "Binding": {
@@ -26152,7 +26076,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Families with Cases": {
+			          "Families with cases": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -29877,22 +29801,22 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "arrangement.of_families_served_CP": {
+			    "arrangement.of_families_reached_CP": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "Arrangement",
-			          "ConceptualProperty": "# of Families Served CP"
+			          "ConceptualProperty": "# of Families Reached CP"
 			        }
 			      },
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "# of families served CP": {
+			          "# of families reached CP": {
 			            "State": "Generated"
 			          }
 			        },
 			        {
-			          "no of family served cp": {
+			          "no of family reached cp": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -29902,7 +29826,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "num of family served cp": {
+			          "num of family reached cp": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -29912,23 +29836,13 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "number of family served cp": {
+			          "number of family reached cp": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
 			            "Weight": 0.757
-			          }
-			        },
-			        {
-			          "Families Served": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
 			          }
 			        },
 			        {
@@ -29943,22 +29857,22 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "arrangement.of_families_served_PP": {
+			    "arrangement.of_families_reached_PP": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "Arrangement",
-			          "ConceptualProperty": "# of Families Served PP"
+			          "ConceptualProperty": "# of Families Reached PP"
 			        }
 			      },
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "# of families served PP": {
+			          "# of families reached PP": {
 			            "State": "Generated"
 			          }
 			        },
 			        {
-			          "no of family served pp": {
+			          "no of family reached pp": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -29968,7 +29882,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "num of family served pp": {
+			          "num of family reached pp": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -29978,7 +29892,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "number of family served pp": {
+			          "number of family reached pp": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -29989,22 +29903,22 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "arrangement.of_families_served_PoP": {
+			    "arrangement.of_families_reached_PoP": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "Arrangement",
-			          "ConceptualProperty": "# of Families Served PoP"
+			          "ConceptualProperty": "# of Families Reached PoP"
 			        }
 			      },
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "# of families served PoP": {
+			          "# of families reached PoP": {
 			            "State": "Generated"
 			          }
 			        },
 			        {
-			          "no of family served pop": {
+			          "no of family reached pop": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -30014,7 +29928,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "num of family served pop": {
+			          "num of family reached pop": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -30024,7 +29938,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "number of family served pop": {
+			          "number of family reached pop": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -42534,164 +42448,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.485
 			          }
-			        },
-			        {
-			          "Days / Nights of Care": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
-			          "Days/Nights of Care": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
-			    },
-			    "arrangement.of_families_supported_CP": {
-			      "Definition": {
-			        "Binding": {
-			          "ConceptualEntity": "Arrangement",
-			          "ConceptualProperty": "# of Families Supported CP"
-			        }
-			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "# of families supported CP": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "no of family supported cp": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.757
-			          }
-			        },
-			        {
-			          "num of family supported cp": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.757
-			          }
-			        },
-			        {
-			          "number of family supported cp": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.757
-			          }
-			        }
-			      ]
-			    },
-			    "arrangement.of_families_supported_PP": {
-			      "Definition": {
-			        "Binding": {
-			          "ConceptualEntity": "Arrangement",
-			          "ConceptualProperty": "# of Families Supported PP"
-			        }
-			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "# of families supported PP": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "no of family supported pp": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.757
-			          }
-			        },
-			        {
-			          "num of family supported pp": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.757
-			          }
-			        },
-			        {
-			          "number of family supported pp": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.757
-			          }
-			        }
-			      ]
-			    },
-			    "arrangement.of_families_supported_PoP": {
-			      "Definition": {
-			        "Binding": {
-			          "ConceptualEntity": "Arrangement",
-			          "ConceptualProperty": "# of Families Supported PoP"
-			        }
-			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "# of families supported PoP": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "no of family supported pop": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.757
-			          }
-			        },
-			        {
-			          "num of family supported pop": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.757
-			          }
-			        },
-			        {
-			          "number of family supported pop": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.757
-			          }
 			        }
 			      ]
 			    },
@@ -42741,6 +42497,16 @@ cultureInfo en-US
 			        },
 			        {
 			          "Total People Supported": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "People Supported": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -43203,22 +42969,22 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "arrangement.of_people_served_label": {
+			    "arrangement.of_people_supported_label": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "Arrangement",
-			          "ConceptualProperty": "# of People Served Label"
+			          "ConceptualProperty": "# of People Supported Label"
 			        }
 			      },
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "# of people served label": {
+			          "# of people supported label": {
 			            "State": "Generated"
 			          }
 			        },
 			        {
-			          "no of person served label": {
+			          "no of person supported label": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -43228,7 +42994,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "num of person served label": {
+			          "num of person supported label": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -43238,7 +43004,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "number of person served label": {
+			          "number of person supported label": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -43248,7 +43014,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "# of person served sticker": {
+			          "# of person supported sticker": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -43258,7 +43024,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "# of person served tag": {
+			          "# of person supported tag": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -43268,7 +43034,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "# of person served decal": {
+			          "# of person supported decal": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -43278,7 +43044,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "# of person served name tag": {
+			          "# of person supported name tag": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -43310,9 +43076,1204 @@ cultureInfo en-US
 			          }
 			        }
 			      ]
+			    },
+			    "volunteer_family_role_approval.of_prospective_families": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Volunteer Family Role Approval",
+			          "ConceptualProperty": "# of Prospective Families"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# of prospective families": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no of prospective family": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "num of prospective family": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "number of prospective family": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "Prospective": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "volunteer_family_role_approval.of_approved_families": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Volunteer Family Role Approval",
+			          "ConceptualProperty": "# of Approved Families"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# of approved families": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no of approved family": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "num of approved family": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "number of approved family": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "Approved": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "volunteer_family_role_approval.of_onboarded_families": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Volunteer Family Role Approval",
+			          "ConceptualProperty": "# of Onboarded Families"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# of onboarded families": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no of onboarded family": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "num of onboarded family": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "number of onboarded family": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "Onboarded": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "volunteer_family_role_approval.of_expired_families": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Volunteer Family Role Approval",
+			          "ConceptualProperty": "# of Expired Families"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# of expired families": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no of expired family": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "num of expired family": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "number of expired family": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "Expired": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "volunteer_family_role_approval.of_denied_families": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Volunteer Family Role Approval",
+			          "ConceptualProperty": "# of Denied Families"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# of denied families": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no of denied family": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "num of denied family": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "number of denied family": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "Denied": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "volunteer_family_role_approval.of_inactive_families": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Volunteer Family Role Approval",
+			          "ConceptualProperty": "# of Inactive Families"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# of inactive families": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no of inactive family": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "num of inactive family": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "number of inactive family": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "Inactive": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "volunteer_family_role_approval.of_families_in_approval_workflow": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Volunteer Family Role Approval",
+			          "ConceptualProperty": "# of Families in Approval Workflow"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# of families in approval workflow": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "volunteer_family_role_approval.status_order": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Volunteer Family Role Approval",
+			          "ConceptualProperty": "status_order"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "status order": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "status_order": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "category order": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "importance order": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "prestige order": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "prominence order": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "condition order": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "class order": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "grade order": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "level order": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "position order": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "rank order": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "arrangement.of_people_served_CP": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Arrangement",
+			          "ConceptualProperty": "# of People Served CP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# of people served CP": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no of person served cp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "num of person served cp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "number of person served cp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "People Supported Directly": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "People Served Directly": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "HELP_impact": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "(HELP) Impact"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "(HELP) impact": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "(help) impression": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "(help) influence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "(help) effect": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "(help) bearing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "(help) power": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "(help) control": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "(help) sway": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "(help) collision": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+			          }
+			        },
+			        {
+			          "(help) brunt": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+			          }
+			        },
+			        {
+			          "(help) crash": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        }
+			      ]
+			    },
+			    "HELP_impact.help_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "(HELP) Impact",
+			          "ConceptualProperty": "Help ID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "help ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "help": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "help identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "help identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "help identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "help credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "assistance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "relief": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "aid": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "benefit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "support": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "service": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
 			    }
 			  },
 			  "Relationships": {
+			    "date_has_volunteer_family_role_approval_of_onboarded_families": {
+			      "Binding": {
+			        "ConceptualEntity": "Date"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "date": {
+			          "Target": {
+			            "Entity": "date"
+			          }
+			        },
+			        "volunteer_family_role_approval.of_onboarded_families": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval.of_onboarded_families"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "date"
+			            },
+			            "Object": {
+			              "Role": "volunteer_family_role_approval.of_onboarded_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dates_have__of_onboarded_families"
+			        }
+			      ]
+			    },
+			    "volunteer_family_role_approval_has_of_approved_families": {
+			      "Binding": {
+			        "ConceptualEntity": "Volunteer Family Role Approval"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "volunteer_family_role_approval": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval"
+			          }
+			        },
+			        "volunteer_family_role_approval.of_approved_families": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval.of_approved_families"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "volunteer_family_role_approval"
+			            },
+			            "Object": {
+			              "Role": "volunteer_family_role_approval.of_approved_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "volunteer_family_role_approvals_have__of_approved_families"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "volunteer_family_role_approval"
+			            },
+			            "Adjectives": [
+			              {
+			                "Approved": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "volunteer_family_role_approval.of_approved_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "of_approved_families_indicates_how_Approved_volunteer_family_role_approvals_are"
+			        }
+			      ]
+			    },
+			    "volunteer_family_has_volunteer_family_role_approval_of_approved_families": {
+			      "Binding": {
+			        "ConceptualEntity": "Volunteer Family"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "volunteer_family": {
+			          "Target": {
+			            "Entity": "volunteer_family"
+			          }
+			        },
+			        "volunteer_family_role_approval.of_approved_families": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval.of_approved_families"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "volunteer_family"
+			            },
+			            "Object": {
+			              "Role": "volunteer_family_role_approval.of_approved_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "volunteer_families_have__of_approved_families"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "volunteer_family"
+			            },
+			            "Adjectives": [
+			              {
+			                "Approved": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "volunteer_family_role_approval.of_approved_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "of_approved_families_indicates_how_Approved_volunteer_families_are"
+			        }
+			      ]
+			    },
+			    "date_has_volunteer_family_role_approval_of_approved_families": {
+			      "Binding": {
+			        "ConceptualEntity": "Date"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "date": {
+			          "Target": {
+			            "Entity": "date"
+			          }
+			        },
+			        "volunteer_family_role_approval.of_approved_families": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval.of_approved_families"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "date"
+			            },
+			            "Object": {
+			              "Role": "volunteer_family_role_approval.of_approved_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dates_have__of_approved_families"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "date"
+			            },
+			            "Adjectives": [
+			              {
+			                "Approved": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "volunteer_family_role_approval.of_approved_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "of_approved_families_indicates_how_Approved_dates_are"
+			        }
+			      ]
+			    },
+			    "volunteer_family_role_approval_has_of_prospective_families": {
+			      "Binding": {
+			        "ConceptualEntity": "Volunteer Family Role Approval"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "volunteer_family_role_approval": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval"
+			          }
+			        },
+			        "volunteer_family_role_approval.of_prospective_families": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval.of_prospective_families"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "volunteer_family_role_approval"
+			            },
+			            "Object": {
+			              "Role": "volunteer_family_role_approval.of_prospective_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "volunteer_family_role_approvals_have__of_prospective_families"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "volunteer_family_role_approval"
+			            },
+			            "Adjectives": [
+			              {
+			                "Prospective": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "volunteer_family_role_approval.of_prospective_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "of_prospective_families_indicates_how_Prospective_volunteer_family_role_approvals_are"
+			        }
+			      ]
+			    },
+			    "volunteer_family_has_volunteer_family_role_approval_of_prospective_families": {
+			      "Binding": {
+			        "ConceptualEntity": "Volunteer Family"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "volunteer_family": {
+			          "Target": {
+			            "Entity": "volunteer_family"
+			          }
+			        },
+			        "volunteer_family_role_approval.of_prospective_families": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval.of_prospective_families"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "volunteer_family"
+			            },
+			            "Object": {
+			              "Role": "volunteer_family_role_approval.of_prospective_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "volunteer_families_have__of_prospective_families"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "volunteer_family"
+			            },
+			            "Adjectives": [
+			              {
+			                "Prospective": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "volunteer_family_role_approval.of_prospective_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "of_prospective_families_indicates_how_Prospective_volunteer_families_are"
+			        }
+			      ]
+			    },
+			    "date_has_volunteer_family_role_approval_of_prospective_families": {
+			      "Binding": {
+			        "ConceptualEntity": "Date"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "date": {
+			          "Target": {
+			            "Entity": "date"
+			          }
+			        },
+			        "volunteer_family_role_approval.of_prospective_families": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval.of_prospective_families"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "date"
+			            },
+			            "Object": {
+			              "Role": "volunteer_family_role_approval.of_prospective_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dates_have__of_prospective_families"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "date"
+			            },
+			            "Adjectives": [
+			              {
+			                "Prospective": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "volunteer_family_role_approval.of_prospective_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "of_prospective_families_indicates_how_Prospective_dates_are"
+			        }
+			      ]
+			    },
+			    "HELP_arrangement_has_HTML_help__total_people_supported": {
+			      "Binding": {
+			        "ConceptualEntity": "(HELP) Arrangements"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "HELP_arrangement": {
+			          "Target": {
+			            "Entity": "HELP_arrangement"
+			          }
+			        },
+			        "HELP_arrangement.HTML_help__total_people_supported": {
+			          "Target": {
+			            "Entity": "HELP_arrangement.HTML_help__total_people_supported"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "HELP_arrangement"
+			            },
+			            "Object": {
+			              "Role": "HELP_arrangement.HTML_help__total_people_supported"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "HELP_arrangements_have_HTML_help__total_people_supported"
+			        }
+			      ]
+			    },
+			    "arrangement_has_of_people_supported_label": {
+			      "Binding": {
+			        "ConceptualEntity": "Arrangement"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "arrangement": {
+			          "Target": {
+			            "Entity": "arrangement"
+			          }
+			        },
+			        "arrangement.of_people_supported_label": {
+			          "Target": {
+			            "Entity": "arrangement.of_people_supported_label"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "arrangement"
+			            },
+			            "Object": {
+			              "Role": "arrangement.of_people_supported_label"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "arrangements_have__of_people_supported_label"
+			        }
+			      ]
+			    },
 			    "client_person_has_arrangement_of_adults_children_supported_CP": {
 			      "Binding": {
 			        "ConceptualEntity": "Client Person"
@@ -43640,105 +44601,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "client_people_have__of_people_supported_CP"
-			        }
-			      ]
-			    },
-			    "arrangement_has_of_families_supported_PoP": {
-			      "Binding": {
-			        "ConceptualEntity": "Arrangement"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "arrangement": {
-			          "Target": {
-			            "Entity": "arrangement"
-			          }
-			        },
-			        "arrangement.of_families_supported_PoP": {
-			          "Target": {
-			            "Entity": "arrangement.of_families_supported_PoP"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "arrangement"
-			            },
-			            "Object": {
-			              "Role": "arrangement.of_families_supported_PoP"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "arrangements_have__of_families_supported_PoP"
-			        }
-			      ]
-			    },
-			    "arrangement_has_of_families_supported_PP": {
-			      "Binding": {
-			        "ConceptualEntity": "Arrangement"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "arrangement": {
-			          "Target": {
-			            "Entity": "arrangement"
-			          }
-			        },
-			        "arrangement.of_families_supported_PP": {
-			          "Target": {
-			            "Entity": "arrangement.of_families_supported_PP"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "arrangement"
-			            },
-			            "Object": {
-			              "Role": "arrangement.of_families_supported_PP"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "arrangements_have__of_families_supported_PP"
-			        }
-			      ]
-			    },
-			    "arrangement_has_of_families_supported_CP": {
-			      "Binding": {
-			        "ConceptualEntity": "Arrangement"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "arrangement": {
-			          "Target": {
-			            "Entity": "arrangement"
-			          }
-			        },
-			        "arrangement.of_families_supported_CP": {
-			          "Target": {
-			            "Entity": "arrangement.of_families_supported_CP"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "arrangement"
-			            },
-			            "Object": {
-			              "Role": "arrangement.of_families_supported_CP"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "arrangements_have__of_families_supported_CP"
 			        }
 			      ]
 			    },
@@ -50416,7 +51278,7 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "arrangement_has_of_families_served_PoP": {
+			    "arrangement_has_of_families_reached_PoP": {
 			      "Binding": {
 			        "ConceptualEntity": "Arrangement"
 			      },
@@ -50427,9 +51289,9 @@ cultureInfo en-US
 			            "Entity": "arrangement"
 			          }
 			        },
-			        "arrangement.of_families_served_PoP": {
+			        "arrangement.of_families_reached_PoP": {
 			          "Target": {
-			            "Entity": "arrangement.of_families_served_PoP"
+			            "Entity": "arrangement.of_families_reached_PoP"
 			          }
 			        }
 			      },
@@ -50440,16 +51302,16 @@ cultureInfo en-US
 			              "Role": "arrangement"
 			            },
 			            "Object": {
-			              "Role": "arrangement.of_families_served_PoP"
+			              "Role": "arrangement.of_families_reached_PoP"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "arrangements_have__of_families_served_PoP"
+			          "ID": "arrangements_have__of_families_reached_PoP"
 			        }
 			      ]
 			    },
-			    "arrangement_has_of_families_served_PP": {
+			    "arrangement_has_of_families_reached_PP": {
 			      "Binding": {
 			        "ConceptualEntity": "Arrangement"
 			      },
@@ -50460,9 +51322,9 @@ cultureInfo en-US
 			            "Entity": "arrangement"
 			          }
 			        },
-			        "arrangement.of_families_served_PP": {
+			        "arrangement.of_families_reached_PP": {
 			          "Target": {
-			            "Entity": "arrangement.of_families_served_PP"
+			            "Entity": "arrangement.of_families_reached_PP"
 			          }
 			        }
 			      },
@@ -50473,16 +51335,16 @@ cultureInfo en-US
 			              "Role": "arrangement"
 			            },
 			            "Object": {
-			              "Role": "arrangement.of_families_served_PP"
+			              "Role": "arrangement.of_families_reached_PP"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "arrangements_have__of_families_served_PP"
+			          "ID": "arrangements_have__of_families_reached_PP"
 			        }
 			      ]
 			    },
-			    "arrangement_has_of_families_served_CP": {
+			    "arrangement_has_of_families_reached_CP": {
 			      "Binding": {
 			        "ConceptualEntity": "Arrangement"
 			      },
@@ -50493,9 +51355,9 @@ cultureInfo en-US
 			            "Entity": "arrangement"
 			          }
 			        },
-			        "arrangement.of_families_served_CP": {
+			        "arrangement.of_families_reached_CP": {
 			          "Target": {
-			            "Entity": "arrangement.of_families_served_CP"
+			            "Entity": "arrangement.of_families_reached_CP"
 			          }
 			        }
 			      },
@@ -50506,12 +51368,12 @@ cultureInfo en-US
 			              "Role": "arrangement"
 			            },
 			            "Object": {
-			              "Role": "arrangement.of_families_served_CP"
+			              "Role": "arrangement.of_families_reached_CP"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "arrangements_have__of_families_served_CP"
+			          "ID": "arrangements_have__of_families_reached_CP"
 			        }
 			      ]
 			    },
@@ -53403,39 +54265,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "arrangements_have__of_people_served_PP"
-			        }
-			      ]
-			    },
-			    "arrangement_has_of_people_served_CP": {
-			      "Binding": {
-			        "ConceptualEntity": "Arrangement"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "arrangement": {
-			          "Target": {
-			            "Entity": "arrangement"
-			          }
-			        },
-			        "arrangement.of_people_served_CP": {
-			          "Target": {
-			            "Entity": "arrangement.of_people_served_CP"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "arrangement"
-			            },
-			            "Object": {
-			              "Role": "arrangement.of_people_served_CP"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "arrangements_have__of_people_served_CP"
 			        }
 			      ]
 			    },
@@ -64137,7 +64966,682 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "arrangement_has_of_people_served_label": {
+			    "volunteer_family_role_approval_is_Inactive1": {
+			      "Binding": {
+			        "ConceptualEntity": "Volunteer Family Role Approval"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "volunteer_family_role_approval": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval"
+			          }
+			        },
+			        "volunteer_family_role_approval.of_inactive_families": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval.of_inactive_families"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "volunteer_family_role_approval"
+			            },
+			            "Adjectives": [
+			              {
+			                "Inactive": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "volunteer_family_role_approval.of_inactive_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "of_inactive_families_indicates_how_Inactive_volunteer_family_role_approvals_are"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "volunteer_family_role_approval"
+			            },
+			            "Object": {
+			              "Role": "volunteer_family_role_approval.of_inactive_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "volunteer_family_role_approvals_have__of_inactive_families"
+			        }
+			      ]
+			    },
+			    "volunteer_family_is_Inactive": {
+			      "Binding": {
+			        "ConceptualEntity": "Volunteer Family"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "volunteer_family": {
+			          "Target": {
+			            "Entity": "volunteer_family"
+			          }
+			        },
+			        "volunteer_family_role_approval.of_inactive_families": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval.of_inactive_families"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "volunteer_family"
+			            },
+			            "Adjectives": [
+			              {
+			                "Inactive": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "volunteer_family_role_approval.of_inactive_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "of_inactive_families_indicates_how_Inactive_volunteer_families_are"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "volunteer_family"
+			            },
+			            "Object": {
+			              "Role": "volunteer_family_role_approval.of_inactive_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "volunteer_families_have__of_inactive_families"
+			        }
+			      ]
+			    },
+			    "date_is_Inactive": {
+			      "Binding": {
+			        "ConceptualEntity": "Date"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "date": {
+			          "Target": {
+			            "Entity": "date"
+			          }
+			        },
+			        "volunteer_family_role_approval.of_inactive_families": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval.of_inactive_families"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "date"
+			            },
+			            "Adjectives": [
+			              {
+			                "Inactive": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "volunteer_family_role_approval.of_inactive_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "of_inactive_families_indicates_how_Inactive_dates_are"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "date"
+			            },
+			            "Object": {
+			              "Role": "volunteer_family_role_approval.of_inactive_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dates_have__of_inactive_families"
+			        }
+			      ]
+			    },
+			    "volunteer_family_role_approval_is_Denied": {
+			      "Binding": {
+			        "ConceptualEntity": "Volunteer Family Role Approval"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "volunteer_family_role_approval": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval"
+			          }
+			        },
+			        "volunteer_family_role_approval.of_denied_families": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval.of_denied_families"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "volunteer_family_role_approval"
+			            },
+			            "Adjectives": [
+			              {
+			                "Denied": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "volunteer_family_role_approval.of_denied_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "of_denied_families_indicates_how_Denied_volunteer_family_role_approvals_are"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "volunteer_family_role_approval"
+			            },
+			            "Object": {
+			              "Role": "volunteer_family_role_approval.of_denied_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "volunteer_family_role_approvals_have__of_denied_families"
+			        }
+			      ]
+			    },
+			    "volunteer_family_is_Denied": {
+			      "Binding": {
+			        "ConceptualEntity": "Volunteer Family"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "volunteer_family": {
+			          "Target": {
+			            "Entity": "volunteer_family"
+			          }
+			        },
+			        "volunteer_family_role_approval.of_denied_families": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval.of_denied_families"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "volunteer_family"
+			            },
+			            "Adjectives": [
+			              {
+			                "Denied": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "volunteer_family_role_approval.of_denied_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "of_denied_families_indicates_how_Denied_volunteer_families_are"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "volunteer_family"
+			            },
+			            "Object": {
+			              "Role": "volunteer_family_role_approval.of_denied_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "volunteer_families_have__of_denied_families"
+			        }
+			      ]
+			    },
+			    "date_is_Denied": {
+			      "Binding": {
+			        "ConceptualEntity": "Date"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "date": {
+			          "Target": {
+			            "Entity": "date"
+			          }
+			        },
+			        "volunteer_family_role_approval.of_denied_families": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval.of_denied_families"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "date"
+			            },
+			            "Adjectives": [
+			              {
+			                "Denied": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "volunteer_family_role_approval.of_denied_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "of_denied_families_indicates_how_Denied_dates_are"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "date"
+			            },
+			            "Object": {
+			              "Role": "volunteer_family_role_approval.of_denied_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dates_have__of_denied_families"
+			        }
+			      ]
+			    },
+			    "volunteer_family_role_approval_is_Expired": {
+			      "Binding": {
+			        "ConceptualEntity": "Volunteer Family Role Approval"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "volunteer_family_role_approval": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval"
+			          }
+			        },
+			        "volunteer_family_role_approval.of_expired_families": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval.of_expired_families"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "volunteer_family_role_approval"
+			            },
+			            "Adjectives": [
+			              {
+			                "Expired": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "volunteer_family_role_approval.of_expired_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "of_expired_families_indicates_how_Expired_volunteer_family_role_approvals_are"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "volunteer_family_role_approval"
+			            },
+			            "Object": {
+			              "Role": "volunteer_family_role_approval.of_expired_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "volunteer_family_role_approvals_have__of_expired_families"
+			        }
+			      ]
+			    },
+			    "volunteer_family_is_Expired": {
+			      "Binding": {
+			        "ConceptualEntity": "Volunteer Family"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "volunteer_family": {
+			          "Target": {
+			            "Entity": "volunteer_family"
+			          }
+			        },
+			        "volunteer_family_role_approval.of_expired_families": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval.of_expired_families"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "volunteer_family"
+			            },
+			            "Adjectives": [
+			              {
+			                "Expired": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "volunteer_family_role_approval.of_expired_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "of_expired_families_indicates_how_Expired_volunteer_families_are"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "volunteer_family"
+			            },
+			            "Object": {
+			              "Role": "volunteer_family_role_approval.of_expired_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "volunteer_families_have__of_expired_families"
+			        }
+			      ]
+			    },
+			    "date_is_Expired": {
+			      "Binding": {
+			        "ConceptualEntity": "Date"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "date": {
+			          "Target": {
+			            "Entity": "date"
+			          }
+			        },
+			        "volunteer_family_role_approval.of_expired_families": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval.of_expired_families"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "date"
+			            },
+			            "Adjectives": [
+			              {
+			                "Expired": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "volunteer_family_role_approval.of_expired_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "of_expired_families_indicates_how_Expired_dates_are"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "date"
+			            },
+			            "Object": {
+			              "Role": "volunteer_family_role_approval.of_expired_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dates_have__of_expired_families"
+			        }
+			      ]
+			    },
+			    "volunteer_family_has_volunteer_family_role_approval_of_onboarded_families": {
+			      "Binding": {
+			        "ConceptualEntity": "Volunteer Family"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "volunteer_family": {
+			          "Target": {
+			            "Entity": "volunteer_family"
+			          }
+			        },
+			        "volunteer_family_role_approval.of_onboarded_families": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval.of_onboarded_families"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "volunteer_family"
+			            },
+			            "Object": {
+			              "Role": "volunteer_family_role_approval.of_onboarded_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "volunteer_families_have__of_onboarded_families"
+			        }
+			      ]
+			    },
+			    "volunteer_family_role_approval_has_of_onboarded_families": {
+			      "Binding": {
+			        "ConceptualEntity": "Volunteer Family Role Approval"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "volunteer_family_role_approval": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval"
+			          }
+			        },
+			        "volunteer_family_role_approval.of_onboarded_families": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval.of_onboarded_families"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "volunteer_family_role_approval"
+			            },
+			            "Object": {
+			              "Role": "volunteer_family_role_approval.of_onboarded_families"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "volunteer_family_role_approvals_have__of_onboarded_families"
+			        }
+			      ]
+			    },
+			    "date_has_volunteer_family_role_approval_of_families_in_approval_workflow": {
+			      "Binding": {
+			        "ConceptualEntity": "Date"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "date": {
+			          "Target": {
+			            "Entity": "date"
+			          }
+			        },
+			        "volunteer_family_role_approval.of_families_in_approval_workflow": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval.of_families_in_approval_workflow"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "date"
+			            },
+			            "Object": {
+			              "Role": "volunteer_family_role_approval.of_families_in_approval_workflow"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dates_have__of_families_in_approval_workflow"
+			        }
+			      ]
+			    },
+			    "volunteer_family_has_volunteer_family_role_approval_of_families_in_approval_workflow": {
+			      "Binding": {
+			        "ConceptualEntity": "Volunteer Family"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "volunteer_family": {
+			          "Target": {
+			            "Entity": "volunteer_family"
+			          }
+			        },
+			        "volunteer_family_role_approval.of_families_in_approval_workflow": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval.of_families_in_approval_workflow"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "volunteer_family"
+			            },
+			            "Object": {
+			              "Role": "volunteer_family_role_approval.of_families_in_approval_workflow"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "volunteer_families_have__of_families_in_approval_workflow"
+			        }
+			      ]
+			    },
+			    "volunteer_family_role_approval_has_of_families_in_approval_workflow": {
+			      "Binding": {
+			        "ConceptualEntity": "Volunteer Family Role Approval"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "volunteer_family_role_approval": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval"
+			          }
+			        },
+			        "volunteer_family_role_approval.of_families_in_approval_workflow": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval.of_families_in_approval_workflow"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "volunteer_family_role_approval"
+			            },
+			            "Object": {
+			              "Role": "volunteer_family_role_approval.of_families_in_approval_workflow"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "volunteer_family_role_approvals_have__of_families_in_approval_workflow"
+			        }
+			      ]
+			    },
+			    "volunteer_family_role_approval_has_status_order": {
+			      "Binding": {
+			        "ConceptualEntity": "Volunteer Family Role Approval"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "volunteer_family_role_approval": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval"
+			          }
+			        },
+			        "volunteer_family_role_approval.status_order": {
+			          "Target": {
+			            "Entity": "volunteer_family_role_approval.status_order"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "volunteer_family_role_approval"
+			            },
+			            "Object": {
+			              "Role": "volunteer_family_role_approval.status_order"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "volunteer_family_role_approvals_have_status_orders"
+			        }
+			      ]
+			    },
+			    "arrangement_has_of_people_served_CP": {
 			      "Binding": {
 			        "ConceptualEntity": "Arrangement"
 			      },
@@ -64148,9 +65652,9 @@ cultureInfo en-US
 			            "Entity": "arrangement"
 			          }
 			        },
-			        "arrangement.of_people_served_label": {
+			        "arrangement.of_people_served_CP": {
 			          "Target": {
-			            "Entity": "arrangement.of_people_served_label"
+			            "Entity": "arrangement.of_people_served_CP"
 			          }
 			        }
 			      },
@@ -64161,29 +65665,29 @@ cultureInfo en-US
 			              "Role": "arrangement"
 			            },
 			            "Object": {
-			              "Role": "arrangement.of_people_served_label"
+			              "Role": "arrangement.of_people_served_CP"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "arrangements_have__of_people_served_label"
+			          "ID": "arrangements_have__of_people_served_CP"
 			        }
 			      ]
 			    },
-			    "HELP_arrangement_has_HTML_help__total_people_supported": {
+			    "HELP_impact_has_help_ID": {
 			      "Binding": {
-			        "ConceptualEntity": "(HELP) Arrangements"
+			        "ConceptualEntity": "(HELP) Impact"
 			      },
 			      "State": "Generated",
 			      "Roles": {
-			        "HELP_arrangement": {
+			        "HELP_impact": {
 			          "Target": {
-			            "Entity": "HELP_arrangement"
+			            "Entity": "HELP_impact"
 			          }
 			        },
-			        "HELP_arrangement.HTML_help__total_people_supported": {
+			        "HELP_impact.help_ID": {
 			          "Target": {
-			            "Entity": "HELP_arrangement.HTML_help__total_people_supported"
+			            "Entity": "HELP_impact.help_ID"
 			          }
 			        }
 			      },
@@ -64191,15 +65695,15 @@ cultureInfo en-US
 			        {
 			          "Attribute": {
 			            "Subject": {
-			              "Role": "HELP_arrangement"
+			              "Role": "HELP_impact"
 			            },
 			            "Object": {
-			              "Role": "HELP_arrangement.HTML_help__total_people_supported"
+			              "Role": "HELP_impact.help_ID"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "HELP_arrangements_have_HTML_help__total_people_supported"
+			          "ID": "HELP_impacts_have_help_ID"
 			        }
 			      ]
 			    },

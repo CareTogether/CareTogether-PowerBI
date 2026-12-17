@@ -89,7 +89,7 @@
                       "Entity": "Arrangement"
                     }
                   },
-                  "Property": "# of Families Served CP"
+                  "Property": "# of Families Reached CP"
                 }
               },
               "queryRef": "Arrangement.# of Families Served CP",
@@ -503,7 +503,7 @@
                 "Entity": "Arrangement"
               }
             },
-            "Property": "# of Families Served CP"
+            "Property": "# of Families Reached CP"
           }
         },
         "type": "Advanced"

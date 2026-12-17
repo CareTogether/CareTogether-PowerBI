@@ -65,6 +65,7 @@ ref table 'Volunteer Family Role Requirements'
 ref table 'Volunteer Person Role Requirements'
 ref table '(HELP) Volunteer Capacity'
 ref table '(HELP) Communities'
+ref table '(HELP) Impact'
 
 ref role Dynamic
 

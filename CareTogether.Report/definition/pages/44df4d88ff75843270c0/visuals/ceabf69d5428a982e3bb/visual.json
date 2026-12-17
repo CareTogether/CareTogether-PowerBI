@@ -682,5 +682,107 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "c7dd93b015029ed5d8c9",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Date"
+              }
+            },
+            "Property": "Year"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "ee9000230189e0725549",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Date"
+              }
+            },
+            "Property": "Month Name Short"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "281cf3b893701445f033",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Date"
+              }
+            },
+            "Property": "Day of Month Number"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "bc820903ba500b161cc3",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Child Location Record Expanded"
+              }
+            },
+            "Property": "# of Days of Care CP"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "f4dfbf923ea4cde1a2af",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Child Location Record Expanded"
+              }
+            },
+            "Property": "# of Nights of Care CP"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "980e7d306bf607f17138",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Child Location Record"
+              }
+            },
+            "Property": "# of Children Cared For CP"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "6d4611e64f504d1ef841",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Child Location Record"
+              }
+            },
+            "Property": "# of First-Time Children Cared For CP"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

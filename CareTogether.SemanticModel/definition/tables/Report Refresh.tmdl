@@ -27,31 +27,31 @@ table 'Report Refresh'
 			VAR TimeUTC =
 			    FORMAT(
 			        RefreshUTC,
-			        "h:mm AM/PM"
+			        "hh:mm AM/PM"
 			    )
 			
 			VAR TimeET =
 			    FORMAT(
 			        RefreshET,
-			        "h:mm AM/PM"
+			        "hh:mm AM/PM"
 			    )
 			
 			VAR TimeCT =
 			    FORMAT(
 			        RefreshCT,
-			        "h:mm AM/PM"
+			        "hh:mm AM/PM"
 			    )
 			
 			VAR TimeMT =
 			    FORMAT(
 			        RefreshMT,
-			        "h:mm AM/PM"
+			        "hh:mm AM/PM"
 			    )
 			
 			VAR TimePT =
 			    FORMAT(
 			        RefreshPT,
-			        "h:mm AM/PM"
+			        "hh:mm AM/PM"
 			    )
 			
 			RETURN

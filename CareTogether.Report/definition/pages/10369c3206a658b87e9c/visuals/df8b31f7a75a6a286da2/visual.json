@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "df8b31f7a75a6a286da2",
   "position": {
     "x": 845.78947368421052,
@@ -713,6 +713,20 @@
           ]
         },
         "howCreated": "User"
+      },
+      {
+        "name": "4a4fb0b4adbbd4a7f3ed",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Volunteer Person Role Approval"
+              }
+            },
+            "Property": "# of Individual Application Outcomes CP"
+          }
+        },
+        "type": "Advanced"
       }
     ]
   }

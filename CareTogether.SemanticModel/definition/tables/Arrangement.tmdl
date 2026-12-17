@@ -166,50 +166,6 @@ table Arrangement
 			)
 		lineageTag: 8ad271ca-c78c-4d39-86ee-36fca90c1947
 
-	measure '# of People Served CP' =
-			
-			/*
-			CP = Current Period
-			
-			Counts the number of unique people served through Arrangements
-			that effectively started within the selected timeframe,
-			regardless of when they were requested.
-			
-			An Arrangement is considered started when:
-			- Its phase is not Cancelled.
-			- Its start date is populated.
-			- Its start date is on or before today.
-			
-			The selected timeframe is applied to the Arrangement Start Date.
-			
-			Each person is counted only once, even if associated
-			with multiple qualifying Arrangements.
-			*/
-			
-			VAR startDate = [Selected Timeframe Start]
-			VAR endDate = [Selected Timeframe End]
-			VAR todayDate = TODAY()
-			
-			RETURN
-			    CALCULATE(
-			        COUNTROWS(
-			            SUMMARIZE(
-			                Arrangement,
-			                Arrangement[organization_id],
-			                Arrangement[person_id]
-			            )
-			        ),
-			        Arrangement[started_utc] >= startDate,
-			        Arrangement[started_utc] < endDate + 1,
-			        Arrangement[phase] <> "Cancelled",
-			        NOT ISBLANK(Arrangement[started_utc]),
-			        Arrangement[started_utc] < todayDate + 1,
-			        NOT ISBLANK(Arrangement[person_id]),
-			        USERELATIONSHIP(Arrangement[location_id], Location[location_id])
-			    )
-		formatString: #,0
-		lineageTag: c6da53c7-7304-4304-b0f4-750e4a5a51db
-
 	measure '# of People Served PP' =
 			
 			/*
@@ -407,7 +363,7 @@ table Arrangement
 			)
 		lineageTag: bb476ad4-2c50-4e2e-92fa-42b5b9447e8e
 
-	measure '# of Families Served CP' =
+	measure '# of Families Reached CP' =
 			
 			/*
 			CP = Current Period
@@ -451,7 +407,7 @@ table Arrangement
 		formatString: #,0
 		lineageTag: be66106a-2ff2-4d0f-9f85-74f77c932213
 
-	measure '# of Families Served PP' =
+	measure '# of Families Reached PP' =
 			
 			/*
 			PP = Previous Period
@@ -499,10 +455,11 @@ table Arrangement
 		formatString: 0
 		lineageTag: db177557-f96a-412e-bc77-2c04942b49c6
 
-	measure '# of Families Served PoP' =
+	measure '# of Families Reached PoP' =
 			
-			VAR currentPeriod = [# of Families Served CP]
-			VAR previousPeriod = [# of Families Served PP]
+			
+			VAR currentPeriod = [# of Families Reached CP]
+			VAR previousPeriod = [# of Families Reached PP]
 			VAR Perc = DIVIDE(currentPeriod - previousPeriod, previousPeriod)
 			
 			RETURN
@@ -913,17 +870,6 @@ table Arrangement
 		formatString: 0
 		lineageTag: d3a67f8c-4134-4489-a5eb-43a4c013704b
 
-	measure '# of Families Supported CP' = [# of Families Served CP]
-		formatString: 0
-		lineageTag: 22ee4169-1df2-4a8a-906b-475d03ca80c0
-
-	measure '# of Families Supported PP' = [# of Families Served PP]
-		formatString: 0
-		lineageTag: 823b2b17-ac14-4439-9472-71e68f8e898d
-
-	measure '# of Families Supported PoP' = [# of Families Served PoP]
-		lineageTag: 4d3f588c-1dbc-4744-a674-62a1d6e67b16
-
 	measure '# of People Supported CP' =
 			
 			
@@ -984,7 +930,7 @@ table Arrangement
 			        ),
 			        NOT ISBLANK ( 'Client Person'[person_id] )
 			    )
-		formatString: 0
+		formatString: #,0
 		lineageTag: 7d6e55e4-024f-4d33-bb04-a81e5ea1eb2d
 
 	measure '# of People Supported PP' =
@@ -1047,7 +993,7 @@ table Arrangement
 			        ),
 			        NOT ISBLANK ( 'Client Person'[person_id] )
 			    )
-		formatString: 0
+		formatString: #,0
 		lineageTag: b38e9065-2b55-4abb-aeac-7316d99388c2
 
 	measure '# of People Supported PoP' =
@@ -1390,11 +1336,62 @@ table Arrangement
 			    )
 		lineageTag: 50d1f5bc-f1c0-45ce-b4c7-40f3c2dd9a5e
 
-	measure '# of Adults/Children Supported CP' = "Adults: " & FORMAT([# of Adults Supported CP], "0") & " | Children: " & FORMAT([# of Children Supported CP], "0")
+	measure '# of Adults/Children Supported CP' =
+			
+			IF(
+			    NOT ISBLANK([# of Adults Supported CP]) || NOT ISBLANK([# of Children Supported CP]),
+			    "Adults: " & FORMAT([# of Adults Supported CP], "0") & " | Children: " & FORMAT([# of Children Supported CP], "0"),
+			    "N/A"
+			)
 		lineageTag: 89f418e0-23f6-48a5-8d13-75c5e60a4d12
 
-	measure '# of People Served Label' = "Includes people served directly"
+	measure '# of People Supported Label' = "Includes people served directly"
 		lineageTag: 8b19bb00-2159-460b-b249-108b926cb3a6
+
+	measure '# of People Served CP' =
+			
+			
+			/*
+			CP = Current Period
+			
+			Counts the number of unique people served through Arrangements
+			that effectively started within the selected timeframe,
+			regardless of when they were requested.
+			
+			An Arrangement is considered started when:
+			- Its phase is not Cancelled.
+			- Its start date is populated.
+			- Its start date is on or before today.
+			
+			The selected timeframe is applied to the Arrangement Start Date.
+			
+			Each person is counted only once, even if associated
+			with multiple qualifying Arrangements.
+			*/
+			
+			VAR startDate = [Selected Timeframe Start]
+			VAR endDate = [Selected Timeframe End]
+			VAR todayDate = TODAY()
+			
+			RETURN
+			    CALCULATE(
+			        COUNTROWS(
+			            SUMMARIZE(
+			                Arrangement,
+			                Arrangement[organization_id],
+			                Arrangement[person_id]
+			            )
+			        ),
+			        Arrangement[started_utc] >= startDate,
+			        Arrangement[started_utc] < endDate + 1,
+			        Arrangement[phase] <> "Cancelled",
+			        NOT ISBLANK(Arrangement[started_utc]),
+			        Arrangement[started_utc] < todayDate + 1,
+			        NOT ISBLANK(Arrangement[person_id]),
+			        USERELATIONSHIP(Arrangement[location_id], Location[location_id])
+			    )
+		formatString: #,0
+		lineageTag: 7daffb65-ebc4-46c5-b37e-1fe1c95fd44b
 
 	column arrangement_id
 		dataType: string

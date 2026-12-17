@@ -1077,6 +1077,235 @@ table 'Volunteer Family Role Approval'
 		displayFolder: Volunteer Capacity
 		lineageTag: 39a5e507-ece0-4764-8b01-7ffd4181ed7d
 
+	measure '# of Prospective Families' =
+			
+			
+			/*
+			Counts unique volunteer families with at least one
+			role approval status valid on the selected snapshot date.
+			
+			Respects the selected approval status, role, and location.
+			Each family is counted once within the current filter context.
+			*/
+			
+			VAR asOfDate = [Selected Timeframe End]
+			RETURN IF(
+			    NOT ISBLANK(asOfDate),
+			    CALCULATE(
+			        COUNTROWS(
+			            SUMMARIZE(
+			                'Volunteer Family Role Approval',
+			                'Volunteer Family Role Approval'[organization_id],
+			                'Volunteer Family'[family_id]
+			            )
+			        ),
+			        'Volunteer Family Role Approval'[valid_from] <= asOfDate,
+			        'Volunteer Family Role Approval'[valid_to] >= asOfDate,
+			        'Approval Status'[status] = "Prospective",
+			        NOT ISBLANK('Volunteer Family Role Approval'[family_id]),
+			        USERELATIONSHIP('Volunteer Family Role Approval'[location_id], Location[location_id])
+			    )
+			)
+		formatString: 0
+		displayFolder: Approvals
+		lineageTag: 38b5a601-9b55-459b-a663-6b3a630e67ab
+
+	measure '# of Approved Families' =
+			
+			
+			/*
+			Counts unique volunteer families with at least one
+			role approval status valid on the selected snapshot date.
+			
+			Respects the selected approval status, role, and location.
+			Each family is counted once within the current filter context.
+			*/
+			
+			VAR asOfDate = [Selected Timeframe End]
+			RETURN IF(
+			    NOT ISBLANK(asOfDate),
+			    CALCULATE(
+			        COUNTROWS(
+			            SUMMARIZE(
+			                'Volunteer Family Role Approval',
+			                'Volunteer Family Role Approval'[organization_id],
+			                'Volunteer Family'[family_id]
+			            )
+			        ),
+			        'Volunteer Family Role Approval'[valid_from] <= asOfDate,
+			        'Volunteer Family Role Approval'[valid_to] >= asOfDate,
+			        'Approval Status'[status] = "Approved",
+			        NOT ISBLANK('Volunteer Family Role Approval'[family_id]),
+			        USERELATIONSHIP('Volunteer Family Role Approval'[location_id], Location[location_id])
+			    )
+			)
+		formatString: 0
+		displayFolder: Approvals
+		lineageTag: 4f3211e5-3cfd-4ee1-a97c-d0c1e1743375
+
+	measure '# of Onboarded Families' =
+			
+			
+			/*
+			Counts unique volunteer families with at least one
+			role approval status valid on the selected snapshot date.
+			
+			Respects the selected approval status, role, and location.
+			Each family is counted once within the current filter context.
+			*/
+			
+			VAR asOfDate = [Selected Timeframe End]
+			RETURN IF(
+			    NOT ISBLANK(asOfDate),
+			    CALCULATE(
+			        COUNTROWS(
+			            SUMMARIZE(
+			                'Volunteer Family Role Approval',
+			                'Volunteer Family Role Approval'[organization_id],
+			                'Volunteer Family'[family_id]
+			            )
+			        ),
+			        'Volunteer Family Role Approval'[valid_from] <= asOfDate,
+			        'Volunteer Family Role Approval'[valid_to] >= asOfDate,
+			        'Approval Status'[status] = "Onboarded",
+			        NOT ISBLANK('Volunteer Family Role Approval'[family_id]),
+			        USERELATIONSHIP('Volunteer Family Role Approval'[location_id], Location[location_id])
+			    )
+			)
+		formatString: 0
+		displayFolder: Approvals
+		lineageTag: 715eae84-acb3-4d94-b662-51aa7ab8d7d9
+
+	measure '# of Expired Families' =
+			
+			/*
+			Counts unique volunteer families with at least one
+			role approval status valid on the selected snapshot date.
+			
+			Respects the selected approval status, role, and location.
+			Each family is counted once within the current filter context.
+			*/
+			
+			VAR asOfDate = [Selected Timeframe End]
+			RETURN IF(
+			    NOT ISBLANK(asOfDate),
+			    CALCULATE(
+			        COUNTROWS(
+			            SUMMARIZE(
+			                'Volunteer Family Role Approval',
+			                'Volunteer Family Role Approval'[organization_id],
+			                'Volunteer Family'[family_id]
+			            )
+			        ),
+			        'Volunteer Family Role Approval'[valid_from] <= asOfDate,
+			        'Volunteer Family Role Approval'[valid_to] >= asOfDate,
+			        'Approval Status'[status] = "Expired",
+			        NOT ISBLANK('Volunteer Family Role Approval'[family_id]),
+			        USERELATIONSHIP('Volunteer Family Role Approval'[location_id], Location[location_id])
+			    )
+			)
+		formatString: 0
+		displayFolder: Approvals
+		lineageTag: 8c4bb8c0-0972-4d20-9717-3da49b14b6eb
+
+	measure '# of Denied Families' =
+			
+			
+			/*
+			Counts unique volunteer families with at least one
+			role approval status valid on the selected snapshot date.
+			
+			Respects the selected approval status, role, and location.
+			Each family is counted once within the current filter context.
+			*/
+			
+			VAR asOfDate = [Selected Timeframe End]
+			RETURN IF(
+			    NOT ISBLANK(asOfDate),
+			    CALCULATE(
+			        COUNTROWS(
+			            SUMMARIZE(
+			                'Volunteer Family Role Approval',
+			                'Volunteer Family Role Approval'[organization_id],
+			                'Volunteer Family'[family_id]
+			            )
+			        ),
+			        'Volunteer Family Role Approval'[valid_from] <= asOfDate,
+			        'Volunteer Family Role Approval'[valid_to] >= asOfDate,
+			        'Approval Status'[status] = "Denied",
+			        NOT ISBLANK('Volunteer Family Role Approval'[family_id]),
+			        USERELATIONSHIP('Volunteer Family Role Approval'[location_id], Location[location_id])
+			    )
+			)
+		formatString: 0
+		displayFolder: Approvals
+		lineageTag: 4923b130-138b-4ff0-9206-7e640d743723
+
+	measure '# of Inactive Families' =
+			
+			
+			/*
+			Counts unique volunteer families with at least one
+			role approval status valid on the selected snapshot date.
+			
+			Respects the selected approval status, role, and location.
+			Each family is counted once within the current filter context.
+			*/
+			
+			VAR asOfDate = [Selected Timeframe End]
+			RETURN IF(
+			    NOT ISBLANK(asOfDate),
+			    CALCULATE(
+			        COUNTROWS(
+			            SUMMARIZE(
+			                'Volunteer Family Role Approval',
+			                'Volunteer Family Role Approval'[organization_id],
+			                'Volunteer Family'[family_id]
+			            )
+			        ),
+			        'Volunteer Family Role Approval'[valid_from] <= asOfDate,
+			        'Volunteer Family Role Approval'[valid_to] >= asOfDate,
+			        'Approval Status'[status] = "Inactive",
+			        NOT ISBLANK('Volunteer Family Role Approval'[family_id]),
+			        USERELATIONSHIP('Volunteer Family Role Approval'[location_id], Location[location_id])
+			    )
+			)
+		formatString: 0
+		displayFolder: Approvals
+		lineageTag: 63bc3620-f075-4297-82e5-186e848be029
+
+	measure '# of Families in Approval Workflow' =
+			
+			
+			/*
+			Counts unique volunteer families with at least one
+			role approval status valid on the selected snapshot date.
+			
+			Respects the selected approval status, role, and location.
+			Each family is counted once within the current filter context.
+			*/
+			
+			VAR asOfDate = [Selected Timeframe End]
+			RETURN IF(
+			    NOT ISBLANK(asOfDate),
+			    CALCULATE(
+			        COUNTROWS(
+			            SUMMARIZE(
+			                'Volunteer Family Role Approval',
+			                'Volunteer Family Role Approval'[organization_id],
+			                'Volunteer Family'[family_id]
+			            )
+			        ),
+			        'Volunteer Family Role Approval'[valid_from] <= asOfDate,
+			        'Volunteer Family Role Approval'[valid_to] >= asOfDate,
+			        NOT ISBLANK('Volunteer Family Role Approval'[family_id]),
+			        USERELATIONSHIP('Volunteer Family Role Approval'[location_id], Location[location_id])
+			    )
+			)
+		formatString: 0
+		displayFolder: Approvals
+		lineageTag: 750f5c2c-4101-4294-be45-8c8e1b42bb18
+
 	column organization_id
 		dataType: string
 		displayFolder: _columns
@@ -1147,6 +1376,9 @@ table 'Volunteer Family Role Approval'
 		lineageTag: 22ef1fe9-1080-47c2-9d94-5752f529055b
 		summarizeBy: none
 		sourceColumn: status
+		sortByColumn: status_order
+
+		changedProperty = SortByColumn
 
 		annotation SummarizationSetBy = Automatic
 
@@ -1322,72 +1554,102 @@ table 'Volunteer Family Role Approval'
 
 		annotation SummarizationSetBy = Automatic
 
+	column status_order
+		dataType: int64
+		formatString: 0
+		displayFolder: _columns
+		lineageTag: 33381747-44b3-46a0-8ba9-1f15b0ee956d
+		summarizeBy: sum
+		sourceColumn: status_order
+
+		annotation SummarizationSetBy = Automatic
+
 	partition 'Volunteer Family Role Approval' = m
 		mode: import
 		queryGroup: Facts
 		source =
 				let
-				  Source = #"OData",
-				  VolunteerFamilyRoleApproval = Source{[Name="FamilyRoleApprovals", Signature="table"]}[Data],
+				    Source = #"OData",
+				    VolunteerFamilyRoleApproval =
+				        Source{[Name = "FamilyRoleApprovals", Signature = "table"]}[Data],
 				
-				  selectColumns = Table.SelectColumns(
-				    VolunteerFamilyRoleApproval,
-				    {
-				      "OrganizationId",
-				      "LocationId",
-				      "FamilyId",
-				      "RoleName",
-				      "Start",
-				      "End",
-				      "Status"
-				    }
-				  ),
+				    selectColumns = Table.SelectColumns(
+				        VolunteerFamilyRoleApproval,
+				        {
+				            "OrganizationId",
+				            "LocationId",
+				            "FamilyId",
+				            "RoleName",
+				            "Start",
+				            "End",
+				            "Status"
+				        }
+				    ),
 				
-				  renameColumns = Table.RenameColumns(
-				    selectColumns,
-				    {
-				      {"OrganizationId", "organization_id"},
-				      {"LocationId", "location_id"},
-				      {"FamilyId", "family_id"},
-				      {"RoleName", "role_name"},
-				      {"Start", "valid_from"},
-				      {"End", "valid_to"},
-				      {"Status", "status"}
-				    }
-				  ),
+				    renameColumns = Table.RenameColumns(
+				        selectColumns,
+				        {
+				            {"OrganizationId", "organization_id"},
+				            {"LocationId", "location_id"},
+				            {"FamilyId", "family_id"},
+				            {"RoleName", "role_name"},
+				            {"Start", "valid_from"},
+				            {"End", "valid_to"},
+				            {"Status", "status"}
+				        }
+				    ),
 				
-				  addRLSKey = Table.AddColumn(
-				    renameColumns,
-				    "rls_key",
-				    each Text.Combine({[organization_id], "-", [location_id]})
-				  ),
+				    addRLSKey = Table.AddColumn(
+				        renameColumns,
+				        "rls_key",
+				        each Text.Combine({[organization_id], "-", [location_id]})
+				    ),
 				
-				  addFamilyUniqueKey = Table.AddColumn(
-				      addRLSKey,
-				      "family_uid",
-				      each
-				          if [family_id] <> null then
-				              Text.Combine({[rls_key], "-", [family_id]})
-				          else
-				              null,
-				      type text
-				  ),
+				    addFamilyUniqueKey = Table.AddColumn(
+				        addRLSKey,
+				        "family_uid",
+				        each
+				            if [family_id] <> null then
+				                Text.Combine({[rls_key], "-", [family_id]})
+				            else
+				                null,
+				        type text
+				    ),
 				
-				  // Roles are not associated with locations - The UID must be ORG + Role Name
-				  addRoleUniqueKey = Table.AddColumn(
-				      addFamilyUniqueKey,
-				      "role_uid",
-				      each
-				          if [role_name] <> null then
-				              Text.Combine({[organization_id], "-", [role_name]})
-				          else
-				              null,
-				      type text
-				  )
+				    // Roles are defined at the organization level.
+				    addRoleUniqueKey = Table.AddColumn(
+				        addFamilyUniqueKey,
+				        "role_uid",
+				        each
+				            if [role_name] <> null then
+				                Text.Combine({[organization_id], "-", [role_name]})
+				            else
+				                null,
+				        type text
+				    ),
 				
+				    statusOrder = [
+				        Prospective = 1,
+				        Approved = 2,
+				        Onboarded = 3,
+				        Denied = 4,
+				        Expired = 5,
+				        Inactive = 6
+				    ],
+				
+				    addStatusOrder = Table.AddColumn(
+				        addRoleUniqueKey,
+				        "status_order",
+				        each
+				            if [status] = null then
+				                7
+				            else
+				                Record.FieldOrDefault(statusOrder, [status], 7),
+				        Int64.Type
+				    ),
+				    #"Colunas Reordenadas" = Table.ReorderColumns(addStatusOrder,{"organization_id", "location_id", "family_id", "role_name", "valid_from", "valid_to", "status_order", "status", "rls_key", "family_uid", "role_uid"})
 				in
-				
-				  addRoleUniqueKey
+				    #"Colunas Reordenadas"
 
 	annotation PBI_NavigationStepName = Navegação
 

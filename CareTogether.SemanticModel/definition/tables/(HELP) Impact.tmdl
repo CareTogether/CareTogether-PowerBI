@@ -1,0 +1,268 @@
+table '(HELP) Impact'
+	lineageTag: 8e67d87f-a259-43de-800d-7a6768b54183
+
+	measure '(HTML) Help - People Served/Supported Over Time' =
+			
+			"
+			<div style='
+			    width:100%;height:100%;box-sizing:border-box;padding:18px;
+			    font-family:Arial,sans-serif;color:#333333;background:#FFFFFF;
+			'>
+			
+			    <!-- HEADER -->
+			    <div style='display:flex;align-items:center;gap:8px;margin-bottom:14px;'>
+			        <div style='
+			            width:22px;height:22px;flex:0 0 22px;
+			            display:flex;align-items:center;justify-content:center;
+			            background:#F2F2F2;border-radius:50%;
+			            font-size:12px;font-weight:700;
+			        '>i</div>
+			
+			        <div style='font-size:15px;font-weight:700;line-height:1.2;'>
+			            People Served/Supported Over Time
+			        </div>
+			    </div>
+			
+			    <!-- DESCRIPTION -->
+			    <div style='font-size:11px;line-height:1.5;margin-bottom:16px;'>
+			        Shows how the number of <b>people served directly</b> and
+			        <b>people supported</b> changed over the selected period.
+			    </div>
+			
+			    <!-- CHART -->
+			    <div style='
+			        font-size:10px;font-weight:700;text-transform:uppercase;
+			        letter-spacing:0.5px;color:#666666;margin-bottom:6px;
+			    '>
+			        What does the chart show?
+			    </div>
+			
+			    <div style='font-size:11px;line-height:1.5;margin-bottom:16px;'>
+			        The <b>line</b> counts distinct direct clients. The <b>bars</b>
+			        count all distinct people in their families, including the direct
+			        clients. Both series use the Arrangement's <b>Start Date</b>
+			        and exclude cancelled Arrangements.
+			    </div>
+			
+			    <!-- NAVIGATION -->
+			    <div style='
+			        font-size:10px;font-weight:700;text-transform:uppercase;
+			        letter-spacing:0.5px;color:#666666;margin-bottom:6px;
+			    '>
+			        How to explore the timeline
+			    </div>
+			
+			    <div style='font-size:11px;line-height:1.5;margin-bottom:14px;'>
+			        Hover over the chart to show the toolbar in the
+			        <b>top-right corner</b>. Use it to navigate between the
+			        <b>Year, Month, and Day</b> levels.
+			    </div>
+			
+			    <!-- DRILL UP -->
+			    <div style='display:flex;align-items:center;gap:12px;margin-bottom:14px;'>
+			        <div style='
+			            width:36px;height:36px;flex:0 0 36px;
+			            display:flex;align-items:center;justify-content:center;
+			            background:#F5F5F5;border-radius:5px;
+			        '>
+			            <svg width='24' height='24' viewBox='0 0 24 24'
+			                 fill='none' stroke='#45B9C8' stroke-width='1.3'
+			                 stroke-linecap='square' stroke-linejoin='miter'
+			                 aria-hidden='true'>
+			                <path d='M12 21V3 M4 11L12 3L20 11'/>
+			            </svg>
+			        </div>
+			
+			        <div style='font-size:11px;line-height:1.5;'>
+			            <b>Drill Up</b><br/>
+			            Click the upward arrow to move to a higher level
+			            <b>(Day → Month → Year)</b>.
+			        </div>
+			    </div>
+			
+			    <!-- EXPAND ALL -->
+			    <div style='display:flex;align-items:center;gap:12px;margin-bottom:16px;'>
+			        <div style='
+			            width:36px;height:36px;flex:0 0 36px;
+			            display:flex;align-items:center;justify-content:center;
+			            background:#F5F5F5;border-radius:5px;
+			        '>
+			            <svg width='24' height='24' viewBox='0 0 24 24'
+			                 fill='none' stroke='#45B9C8' stroke-width='1.3'
+			                 stroke-linecap='square' stroke-linejoin='miter'
+			                 aria-hidden='true'>
+			                <path d='M12 3V10 M5 10H19 M5 10V20 M19 10V20
+			                         M1 16L5 20L9 16 M15 16L19 20L23 16'/>
+			            </svg>
+			        </div>
+			
+			        <div style='font-size:11px;line-height:1.5;'>
+			            <b>Expand All Down One Level</b><br/>
+			            Click the branching downward arrow to show the next level
+			            <b>(Year → Month → Day)</b> while keeping the higher levels visible.
+			        </div>
+			    </div>
+			
+			    <!-- INFO BOX -->
+			    <div style='
+			        width:100%;box-sizing:border-box;
+			        background:#F5F5F5;border-radius:7px;padding:11px 12px;
+			    '>
+			        <div style='font-size:10px;font-weight:700;margin-bottom:5px;'>
+			            Why can the monthly counts add up to more than the card total?
+			        </div>
+			
+			        <div style='font-size:10px;line-height:1.5;color:#555555;'>
+			            Each point counts people once within its own date group.
+			            A person can appear in both January and March, while the card
+			            counts that person once across the full selected period.
+			        </div>
+			    </div>
+			
+			    <!-- NOTE -->
+			    <div style='
+			        margin-top:14px;padding-top:12px;
+			        border-top:1px solid #E5E5E5;
+			        font-size:10px;line-height:1.45;color:#666666;
+			    '>
+			        <b>Note:</b> The Period filter sets the date range. The hierarchy
+			        controls how the chart groups dates within that range.
+			    </div>
+			
+			</div>
+			"
+		displayFolder: HTML
+		lineageTag: 7990a6ca-db6d-4011-b9cc-ddaeb63d7ace
+
+	measure '(HTML) Help - Arrangements Started by Type' =
+			
+			"
+			<div style='width:100%;height:100%;box-sizing:border-box;padding:18px;font-family:Arial,sans-serif;color:#333333;background:#FFFFFF;'>
+			
+			    <!-- HEADER -->
+			    <div style='display:flex;align-items:center;gap:8px;margin-bottom:14px;'>
+			        <div style='width:22px;height:22px;flex:0 0 22px;display:flex;align-items:center;justify-content:center;background:#F2F2F2;border-radius:50%;font-size:12px;font-weight:700;'>i</div>
+			        <div style='font-size:15px;font-weight:700;line-height:1.2;'>Arrangements Started by Type</div>
+			    </div>
+			
+			    <!-- DESCRIPTION -->
+			    <div style='font-size:11px;line-height:1.5;margin-bottom:16px;'>
+			        Compares the volume, reach, and childcare provided for each Arrangement type during the selected period.
+			    </div>
+			
+			    <!-- TABLE -->
+			    <div style='font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;color:#666666;margin-bottom:6px;'>
+			        What does the table show?
+			    </div>
+			    <div style='font-size:11px;line-height:1.5;margin-bottom:16px;'>
+			        Each row represents one <b>Arrangement type</b>. The reach columns show distinct families reached, direct clients, and all people supported in those families. The childcare columns show distinct children who received volunteer childcare and the days and nights of care recorded.
+			    </div>
+			
+			    <!-- INFO BOX -->
+			    <div style='width:100%;box-sizing:border-box;background:#F5F5F5;border-radius:7px;padding:11px 12px;'>
+			        <div style='font-size:10px;font-weight:700;margin-bottom:5px;'>How does the period apply?</div>
+			        <div style='font-size:10px;line-height:1.5;color:#555555;'>
+			            Arrangements Started and the reach columns use the Arrangement's <b>Start Date</b>. Childcare columns use the dates when care was provided, so they can include care from Arrangements that started before the selected period.
+			        </div>
+			    </div>
+			
+			    <!-- NOTE -->
+			    <div style='margin-top:14px;padding-top:12px;border-top:1px solid #E5E5E5;font-size:10px;line-height:1.45;color:#666666;'>
+			        <b>Totals:</b> A family, person, or child can appear under multiple Arrangement types. The total counts each once across the included types.
+			    </div>
+			
+			</div>
+			"
+		displayFolder: HTML
+		lineageTag: 751dabec-336e-4825-b6f7-39e5571b91a1
+
+	measure '(HTML) Help - Impact by Location' =
+			
+			"
+			<div style='width:100%;height:100%;box-sizing:border-box;padding:18px;font-family:Arial,sans-serif;color:#333333;background:#FFFFFF;'>
+			
+			    <!-- HEADER -->
+			    <div style='display:flex;align-items:center;gap:8px;margin-bottom:14px;'>
+			        <div style='width:22px;height:22px;flex:0 0 22px;display:flex;align-items:center;justify-content:center;background:#F2F2F2;border-radius:50%;font-size:12px;font-weight:700;'>i</div>
+			        <div style='font-size:15px;font-weight:700;line-height:1.2;'>Impact by Location</div>
+			    </div>
+			
+			    <!-- DESCRIPTION -->
+			    <div style='font-size:11px;line-height:1.5;margin-bottom:16px;'>
+			        Compares requests for help, cases opened, Arrangements started, people reached, and childcare provided across the selected locations.
+			    </div>
+			
+			    <!-- TABLE -->
+			    <div style='font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;color:#666666;margin-bottom:6px;'>
+			        How should I read each row?
+			    </div>
+			    <div style='font-size:11px;line-height:1.5;margin-bottom:16px;'>
+			        Referrals are counted by <b>creation date</b>, cases by <b>opening date</b>, and Arrangements and reach by <b>Arrangement start date</b>. Children Cared For, Days of Care, and Nights of Care use the dates when childcare was provided.
+			    </div>
+			
+			    <!-- INFO BOX -->
+			    <div style='width:100%;box-sizing:border-box;background:#F5F5F5;border-radius:7px;padding:11px 12px;'>
+			        <div style='font-size:10px;font-weight:700;margin-bottom:5px;'>Understanding the people counts</div>
+			        <div style='font-size:10px;line-height:1.5;color:#555555;'>
+			            <b>Total People Supported</b> includes direct clients and other members of their families. The Adults and Children columns break down that total. <b>Children Cared For</b> counts children who received recorded volunteer childcare during the period.
+			        </div>
+			    </div>
+			
+			    <!-- NOTE -->
+			    <div style='margin-top:14px;padding-top:12px;border-top:1px solid #E5E5E5;font-size:10px;line-height:1.45;color:#666666;'>
+			        <b>Totals:</b> Within the same organization, a family or person can appear in more than one location. The total deduplicates these counts across the selected locations.
+			    </div>
+			
+			</div>
+			"
+		displayFolder: HTML
+		lineageTag: d006e52c-64a9-47e0-b6e5-ec12b89444cc
+
+	measure '(HTML) Help - Dynamic Pop-up - Impact' =
+			
+			VAR HelpID =
+			    SELECTEDVALUE(
+			        '(HELP) Impact'[Help ID]
+			    )
+			
+			RETURN
+			    SWITCH(
+			        HelpID,
+			
+			        "PEOPLE_SERVED_SUPPORTED_OVER_TIME",
+			            [(HTML) Help - People Served/Supported Over Time],
+			
+			        "ARRANGEMENTS_STARTED_BY_TYPE",
+			            [(HTML) Help - Arrangements Started by Type],
+			
+			        "IMPACT_BY_LOCATION",
+			            '(HELP) Impact'[(HTML) Help - Impact by Location],
+			
+			        BLANK()
+			    )
+		displayFolder: Measures
+		lineageTag: 7b75bce2-f457-4bfa-8c8f-d5ddb29c9633
+
+	column 'Help ID'
+		lineageTag: de99c253-4d6c-469b-9cc4-dfb74ac67416
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Help ID]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition '(HELP) Impact' = calculated
+		mode: import
+		source =
+				
+				DATATABLE(
+				    "Help ID", STRING,
+				    {
+				        {"PEOPLE_SERVED_SUPPORTED_OVER_TIME"},
+				        {"ARRANGEMENTS_STARTED_BY_TYPE"},
+				        {"IMPACT_BY_LOCATION"}
+				    }
+				)
+
+	annotation PBI_Id = ec48119bba9f4634800756fa552ad541
+

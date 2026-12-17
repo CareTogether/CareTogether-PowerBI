@@ -103,7 +103,7 @@
             "endDate": {
               "expr": {
                 "Literal": {
-                  "Value": "datetime'2026-11-13T00:00:00'"
+                  "Value": "datetime'2026-12-09T00:00:00'"
                 }
               }
             },
@@ -147,7 +147,7 @@
                         },
                         "Right": {
                           "Literal": {
-                            "Value": "datetime'2026-11-14T00:00:00'"
+                            "Value": "datetime'2026-12-10T00:00:00'"
                           }
                         }
                       }
@@ -226,6 +226,11 @@
           }
         }
       ]
+    },
+    "syncGroup": {
+      "groupName": "Date",
+      "fieldChanges": true,
+      "filterChanges": true
     },
     "drillFilterOtherVisuals": true
   },
